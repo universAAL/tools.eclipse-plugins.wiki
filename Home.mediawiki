@@ -24,14 +24,16 @@ Tools ready for use:
 * [[Project and Item Wizards|Project and Item Wizards]] 
 * [[Ontology Project Wizard|Ontology Project Wizard]]
 * [[Ontology modelling|Ontology Modelling Tool]]
-* [[Service Modelling DSL Tool | Service Modelling DSL Tool]]
-* [[Service Modelling UML Tool|Service Modelling UML Tool]]
 * [[Model Transformation Tool|Model Transformation Tool]]
 * [[OWL2UML Transformation Tool|OWL2UML Transformation Tool]]
 * [[Service/application project build|Service/Application Project Build]]
-* [[Configuration Editor|Configuration Editor]]
 * [[Pax Runner|Pax Runner]]
 * [[Uaal pax runner|uAAL Pax Runner]]
+
+Tools currently not available:
+* [[Service Modelling DSL Tool | Service Modelling DSL Tool]]
+* [[Service Modelling UML Tool|Service Modelling UML Tool]]
+* [[Configuration Editor|Configuration Editor]]
 * [[MPA packager|Application Packager]]
 * [[External Service Integrator|External Service Integrator]]
 
