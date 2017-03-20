@@ -24,7 +24,7 @@ The following table describes the content of the trunk folder of the Subversion 
 |-
 | prerequisites || X || 3rd party tools that are requirements for AAL Studio
 |-
-| profiles || X || Ontology Modelling Tool, Service Modelling DSL Tool and Service Modelling UML Tool packaged into one feature
+| modelling || X || Ontology Modelling Tool, Service Modelling DSL Tool and Service Modelling UML Tool packaged into one feature
 |-
 | transformations || X || Model Transformation Tool, OWL2Java Transformation Tool, and OWL2UML Transformation Tool. The first two constitute one Eclipse feature, while OWL2UML has a separate feature.
 |-
