@@ -1,0 +1,205 @@
+{{PageNavigate
+|Project=[[Home|Tools wiki]]
+|Cr=[[UStore|uStore]]
+|Prev=[[MakroRecorder|MakroRecorder Recording Tool]]
+|Next=
+}}
+<br/>
+__TOC__
+== Role and benefits of this tool ==
+
+uStore is the one-stop-shop for universAAL services of all kinds: software, hardware and human resources. 
+Service providers and developers can offer their services on uStore, while beneficiaries are able to find the most suitable service for their profile, needs, environment etc. The innovation of uStore is the creation of a one meeting point for all the stakeholders. The goal of uStore is to speed up the adoption and spreading of AAL Services by making it easier and more comfortable for the users to get the services they are looking for.
+
+== Overview of functionality ==
+
+The one-stop-shop for universAAL, uStore, is an eCommerce platform that is customized to the unique requirements and use cases of universAAL. 
+The core component of uStore is an eCommerce solution of IBM, WebSphere Commerce, which provides the ability to conduct commerce and specifically assist in publishing and purchasing AAL services. The built-in wizards for social commerce provide the interaction among all the involved stakeholders and help to establish an online community around uStore. 
+
+This figure describes the uStore architecture. It covers the interactions between the inner components of uStore and the interactions of uStore with other universAAL tools such as the AAL studio and the universAAL runtime platform.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStore.jpg|400px|uStore architecture]]
+
+The detailed manuals for installing, configuring and operating uStore are available in D3.4-part V-Manuals document.
+The manuals are divided according to the different roles; the main stakeholders of universAAL who access uStore for publishing and consuming AAL services, the developers who develop extensions to WebSphere Commerce and enhance the functionalities of the store and the administrators who operate the runtime store.
+
+For example, the following steps describe the process of purchasing an AAL service in uStore:
+
+1. Access the [http://ustore.universaal.org/ uStore site] 
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreMainUI.jpg|400px]]
+
+2. Sign in with your username/password
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreLogin.jpg|400px]]
+
+3. Select the service that you are interested in
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreTTAService.jpg|400px]]
+
+4. Click on the SLA Information link below the image to review the service level agreement
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreSLA.jpg|400px]]
+
+5. Click on the items that are contained in this service to review their details
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreItems.jpg|400px]]
+
+6. Go back to the service details page and click <b>Add to Cart</b>. The item has been successfully added to the shopping cart
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreShoppingCart.jpg|400px]]
+
+7. Click <b>Checkout</b>. The shopping cart is displayed
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreCheckout.jpg|400px]]
+
+8. Click <b>Checkout</b>. The Shipping & Billing method page is displayed
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreBilling.jpg|400px]]
+
+9. Select the Billing Method from the drop down list and click <b>Next</b>. The Order Summary page is displayed. Click <b>Order</b>
+
+NOTE: There are no online billing methods available for now. Select one of the offline billing methods (such as 'Bill me later' or 'Pay later')
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreOrderSummary.jpg|400px]]
+
+10. The service was successfully ordered
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreSuccessfulOrder.jpg|400px]]
+
+11. Click the <b>Order Status</b> link at the right top menu bar. The <b>My Orders</b> page is opened and displays the customer's order history in a table
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreMyOrders.jpg|400px]]
+
+12. Verify the status of your last order. If the status is 'payment approved' then click on the <b>Details</b> link and  open the order details summary page
+
+NOTE: The status of the order is automatically changed to 'payment approved' since only offline billing methods are supported 
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/UStoreOrderDetails.jpg|400px]]
+
+13. Click on the <b>Download</b> link to download the application bundle of the service you have just purchased
+
+== Installation guide ==
+
+The detailed instructions for installing both the runtime environment and the development environment of IBM WebSphere Commerce are available in D3.4-part V-Manuals document.
+
+== Useful Links ==
+
+* [http://forge.universaal.org/svn/uaalustore uStore code]
+
+* [http://ustore.universaal.org/ Main uStore web UI for end users and others]
+
+* [http://ustore.universaal.org/management uStore web UI for developers and service providers (Management Center)]
+
+== Release history ==
+
+{{ToolsReleaseTimetable}}
+
+=== Release for D3.4-A ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | Requirements and use cases for uStore
+
+Analysis and selection of the eCommerce platform
+
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| -
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+| Selection of the Content Management System and the Ticketing System that will be integrated with the eCommerce platform
+|- valign="top"
+! scope="row" | Features not yet implemented
+| Future work is described in the last chapter of the deliverable
+|}
+
+=== Release for D3.4-B ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | Initial implementation of uStore including AAL applications, hardware, human resources and AAL services
+
+Initial customization of the Ticketing System
+
+Manuals for the different stakeholders
+
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| Selection of the Content Management System and the Ticketing System that will be integrated with the IBM WebSphere Commerce
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+| -
+|- valign="top"
+! scope="row" | Features not yet implemented
+| Integration with the other universAAL tools and with the universAAL middleware
+
+Social commerce
+|}
+
+=== Plans for Release D3.4-C ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | Social commerce
+
+Integration with the Nexus server
+
+Integration with the universAAL tools (AAL Studio, uCC and conformance tools)
+
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| Integration with the uCC that demonstrates the deployment of services from uStore
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+| Interface to universAAL middleware 2.0
+|- valign="top"
+! scope="row" | Features not yet implemented
+| Integration with universAAL middleware
+
+personalized store
+
+payment policies & service subscriptions
+
+access control
+|}
+
+=== Plans for Release D3.4-D ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | Service life cycle management (based on uapp and usrv files)
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| Integration with uAAL mw 2.0 and backwards compatibility with the old services that installed by the old uCC running on uAAL mw 1.3
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+| -
+|- valign="top"
+! scope="row" | Features not implemented
+| Personalized store based on the user profile and his AAL space profile - dependency on WP2 and significant effort required from T3.4
+
+payment policies - low priority
+
+service subscriptions - low priority
+
+access control - low priority for demonstrating the use cases of uStore
+|}
+<br>
+
+== Developers and contact point ==
+{| border="1" cellpadding="4" 
+|- valign="top"
+! scope="row" | Developers
+|[http://forge.universaal.org/gf/user/roni/ Roni Ram] (IBM)
+[http://forge.universaal.org/gf/user/annabu/ Anna Burla] (IBM)<br>
+[http://forge.universaal.org/gf/user/bakalov/ Ivailo Bakalov] (ProSyst)<br>
+[http://forge.universaal.org/gf/user/venelin/ Venelin Arnaudov] (ProSyst)
+|- valign="top"
+! scope="row" | Contact point
+|[http://forge.universaal.org/gf/user/roni/ Roni Ram]
+|}

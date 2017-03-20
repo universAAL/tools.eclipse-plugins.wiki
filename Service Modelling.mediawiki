@@ -1,0 +1,121 @@
+{{PageNavigate
+|Project=[[Home|Tools wiki]]
+|Cr=[[Service Modelling|Service Modelling UML Tool]]
+|Prev=[[Domain Specific Language Tools | Service Modelling DSL Tool ]]
+|Next=[[Coding Assistant Tool|Coding Assistant Tool]]
+}}
+== Role and benefits of this tool ==
+The AAL Studio Service Modeling UML Tool is a new UML-based modelling tool that simplifies the creation of service profiles for the universAAL platform. The overall concept is to allow developers to design AAL services using UML with special support for Service Oriented Computing Systems. The Service Modeling UML Tool provides a set of UML profiles that extends the generic UML language with AAL and service specific language elements. These extensions are provided in the form of stereotypes (a meta-type name), tagged values (attributes on the stereotypes) and constraints (rules, pre/post conditions and invariants, about the elements and their relationships). 
+'''The idea is that the Service Modelling Tool can be used separately (minimum installation of AAL Studio) or as a intermediate part of a complete AAL Service design process'''
+
+The current Service Modelling UML tool uses two UML profiles from OMG.
+# SOAML profile (http://www.soaml.org)  holding concepts relevant for SOA design at enterprise, information and engineering viewpoints (ref RM-ODP). 
+# A combinted version of SoaML and ODM profile (http://www.omg.org/spec/ODM/1.0/) holding concepts relevant for ontology bindings in universAAL service designs.
+
+The AAL Studio Service Modelling tool uses only subsets of the SOAML and ODM language extensions. The concept are only used if they add value to the tool in providing:
+
+# Developers with a flexible but standardized domain vocabulary for SOA design
+# Adhere to best practice domain design
+# A easy to use design tool that can be reused across design platforms, e.g, be transferred to other UML tools (along with the required UML profiles)
+# A powerful code generation mechanism for generating code and documentation for the system under design.
+
+The role of the Service Modeling UML Tool in AAL Studio is to provide AAL service designers with a UML based editor that assists in creating correct, complete and confine services designs that can be transformed into code executable on the uAAL Platform.
+
+== Overview of functionality ==
+
+The tool provides an UML based interface that enable the definition of a diagram as shown in the figure below:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/RobotCleaningService.png|||alt=service design|A service design for robotCleaning]]
+
+The mapping between service design and ontology is done with the realization of the class from the ontology (here VacuumCleaning).
+
+From the design model, a Java service profile can be generated. The java implementation of the service profile can be used with the AAPI interface of the universAAL middleware platform.
+
+----
+
+
+There are a few steps that must be followed to create a service model
+
+*Create an Empty EMF project from the file menu 
+*Create a "Service model" from the file menu. See figure below:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/ServiceModelMenu.png]]
+*Select the default model object (only Service Interface is available at the time of writing). See figure below:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/ServiceOperation.png]]
+*From the context menu, start adding operation that should be available on the service interface.
+*On the operation, specify input parameters, output parameters and service effects as needed.
+**For service effects, select between Add, Remove and Change. Add names and values for the effect.
+**For input/output parameters, specify the property path to the appropriate ontology concept when required. This can be done through the properties view row. The "..." button will invoke a popup window with a filtered set of available ontology concepts. See figure below for the LightingService:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/PropertyPathParameter.png]]
+
+----
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+This plugin requires Eclipse Helios 3.6 with Eclipse Modelling Tools. Although 3.5 can be extended with Papyrus plugins the namespaces have changed when integrating Papyrus into the Eclipse 3.6 release.
+
+=== Tool installation procedure ===
+The Modelling Tool can be installed from the universAAL Eclipse update site. 
+[[http://a1gforge.igd.fraunhofer.de/mediawiki/index.php?title=Eclipse_Update_Site Details about the update site here ]]
+
+== Release History ==
+
+{{ToolsReleaseTimetable}}
+
+
+=== Release for D3.1-D ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | 
+Supporting simple service design. Bug fixes
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| Not supporting the full range of service features. Testing done on simple, but relevant services only
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+|Not tested thoroughly.
+|- valign="top"
+! scope="row" | Features not yet implemented
+| No features planned. Will be balanced with the implementation of the Service Modelling DSL Tool efforts
+|}
+
+=== Release for D3.1-C ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | 
+No progress
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| N/A
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+|N/A
+|- valign="top"
+! scope="row" | Features not yet implemented
+| Planned for next version: support for creating service profiles in UML with references to ontologies defined in UML.
+|}
+=== Release for D3.1-B ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | 
+*Added support for SoaML modelling. 
+*Provided simple example based on Health Management AAL Service
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| This release allows for full SoaML specification. The SoaML is not fully tested, and there are no guidelines for selecting diagrams or stereotypes yet.
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+|No constraints added
+|- valign="top"
+! scope="row" | Features not yet implemented
+| No predefined AAL Studio diagrams provided.
+|}

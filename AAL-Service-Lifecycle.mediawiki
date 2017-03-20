@@ -1,0 +1,69 @@
+== Concept map ==
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/AAL_Service_Lifecycle.jpg|800px|AAL Service Lifecycle concept map]]
+<br/>
+As published in D1.3-D Part II - Reference Model
+
+== Files and main process ==
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/SLC_Overview.png|800px|AAL Service Lifecycle overview]]
+
+
+=== .uapp file ===
+Packages the application parts
+Created by developer
+Published on uStore
+Used by Service Provider to compose an AAL Service
+
+For more to to [[AAL Application|here]].
+
+=== .usrv file ===
+Contains:
+* one or more applications, provided in one or more .uapp files
+* description of hardware delivered to the user
+* description of the human resources involved
+* information about SLA, license, paymenmt, support, contact ...
+
+Fore more go to [[AAL Service|here]]
+
+=== Stages, operations, tools and responsible partners ===
+
+1. Creation of the AAL Application by a developer
+
+* Input
+** Application binaries
+** Application resource data
+** Application properties file
+** Application POM 
+** Meta-data (name of application, developer..)
+** XML Schema Description UALL-UAPP.xsd
+** Ontology repository, for validation only
+
+* Tools
+** uapp packager of AAL Studio 
+** (manual creation of the xml descriptor and packaging the uapp file, out of scope here)
+
+* Responsible
+** Manlio (CNR)
+
+* Output
+** uapp file published at ??? uStore Application Repository?
+
+2. Publishing the uapp file at the uStore Application Repository
+
+* Input
+** The uapp file
+
+* Tools
+** uStore UI (human managed)
+** AAL Studio (via APIs)
+
+* Responsible
+** Roni (IBM) for uStore part
+** Shanshan (SINTEF) for the API mode
+
+* Output
+** registration in the uStore DB
+** parsed descriptor
+** the application made available inthe AppRepository for use by Service Providers
+
+3.
+...

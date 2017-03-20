@@ -1,0 +1,44 @@
+== Role and benefits of this tool ==
+
+Update sites are the standard way of packaging and providing extensions to the Eclipse environment, and is well known by developers using Eclipse. The Eclipse platform provides built-in support for installing and updating software from update sites. While plugins can also be installed more manually in Eclipse by downloading files and dropping them in the correct sub-folder of Eclipse, using update sites are the preferred way because they provide a more automated approach that also supports checking for and updating to new versions of installed plugins. 
+
+Using update sites will be the preferred way of downloading and installing the AAL Studio tools (i.e., the Eclipse based developer tools of universAAL).
+
+== Overview of functionality ==
+The Eclipse Update Site for universAAL packages the Eclipse based tools of universAAL for easy downloading and installation from Eclipse. The update site can be accessed from the built-in functionality of Eclipse.
+
+The update site is available at as part of the [http://depot.universaal.org universAAL Developer Depot], under the following direct link:
+[http://depot.universaal.org/eclipse-update/ http://depot.universaal.org/eclipse-update/]
+
+The update site contains AAL Studio tools and some prerequisite tools, and is organized in three categories:
+* AAL Studio prerequisites: 3rd party tools that are required in order to run the AAL Studio tools
+* AAL Studio tools: the main tools of the AAL Studio that currently provide useful functionality to developers
+* AAL Studio upcoming tools: preview of tools that are not yet ready for regular use. 
+
+The [[AAL Studio overview and installation#Installation guide|AAL Studio installation guide]] provide screen-shots and more detail on how to use the update site to install the tools.
+
+== Installation guide ==
+The necessary software to install from update sites are already included in Eclipse.
+
+Eclipse itself can be downloaded from: [http://www.eclipse.org/downloads/ http://www.eclipse.org/downloads/]
+
+=== Prerequisites and dependencies ===
+N/A
+
+=== Tool installation procedure ===
+N/A
+
+== Known remaining limitations and problems ==
+None
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+|[http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav] (SINTEF)
+|- 
+! valign="top" | Contact point
+|Institute: [http://www.sintef.no/home/Information-and-Communication-Technology-ICT/ SINTEF ICT]<br>
+Department: [http://www.sintef.no/home/Information-and-Communication-Technology-ICT/Software-Engineering-Safety-and-Security/ Software Engineering, Safety and Security]<br>
+Phone: +47 73 593000<br>
+Contact person: [http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav]
+|}

@@ -1,0 +1,68 @@
+The universAAL developer tools were developed to simplify and assist the developer in developing AAL services and components for the universAAL platform. These pages provide documentation for developers that will use the tools, and also information useful to the tool developers that create or update the tools. In addition this pages describe the universAAL configuration and personalization tools that will be used by end users and deployers to install, configure and personalize AAL applications.
+<!--
+{| class="uaal_project_id_card" style="cellspacing=0; bordercolor=gray; align=left; valign=top;"
+! align="left" bgcolor="#DDDDDD" colspan="2" | Links of Interest
+|-
+| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | GForge Project
+| http://forge.universaal.org/gf/project/uaaltools/
+|-
+| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Issue Tracker
+| http://forge.universaal.org/gf/project/uaaltools/tracker/
+|-
+| class="uaal_project_id_card_highlight" bgcolor="#EEEEEE" | Forums
+| http://forge.universaal.org/gf/project/uaaltools/forum/
+|}
+-->
+== [[Overview of the universAAL toolchain|Architectural overview]] ==
+
+== Server side tools ==
+* [[Developer Depot Server|Developer Depot Server]]
+* [[Eclipse Update Site|Eclipse Update Site]]
+
+== [[AAL Studio overview and installation|AAL Studio]] ==
+Tools ready for use:
+* [[AAL Studio overview and installation]]
+* [[Dashboard|Dashboard]]
+* [[Project and Item Wizards|Project and Item Wizards]] 
+* [[Developer Depot Client|Developer Depot Client]]
+* [[Ontology Project Wizard|Ontology Project Wizard]]
+* [[Ontology modelling|Ontology Modelling Tool]]
+* [[Service Modelling DSL Tool | Service Modelling DSL Tool]]
+* [[Service Modelling UML Tool|Service Modelling UML Tool]]
+* [[Model Transformation Tool|Model Transformation Tool]]
+* [[OWL2UML Transformation Tool|OWL2UML Transformation Tool]]
+* [[Service/application project build|Service/Application Project Build]]
+* [[Coding Assistant Tool|Coding Assistant Tool]]
+* [[Configuration Editor|Configuration Editor]]
+* [[Pax Runner|Pax Runner]]
+* [[Uaal pax runner|uAAL Pax Runner]]
+* [[Log Monitor|Log Monitor]]
+* [[Conformance tool|Conformance Tool]]
+* [[MPA packager|Application Packager]]
+* [[uStore Publishing Client|uStore Publishing Client]]
+* [[External Service Integrator|External Service Integrator]]
+
+<!--
+__ uCC - universAAL Control Center __
+*[[uCC - configuration and personalization|uCC - Configuration and Personalization Tool]]
+
+uCC plugins:
+*[[MakroRecorder|Makro Recorder]]
+*[[Profile Editor|Profile Editor]]
+*[[uStore plug-in|uStore]]
+
+__ uStore __
+* [[uStore|uStore - The one-stop-shop for AAL services]]
+-->
+
+== Other tool-related information ==
+<!--* [[Release timetable|Release timetable]] gives an overview of when the tools are released 
+* [[Project Deliverables|Project deliverables]] gives an overview of the tools grouped by the project deliverable they are produced in-->
+* [[SVN organization|Organization of the tool projects in repository]] describes how the source code of the tools is organized in the Subversion repository
+* [[Building AAL Studio|Building AAL Studio]] describes how to build the AAL Studio and its update site from source code
+<!--* [[Developer Depot setup|Developer Depot setup]] describes the setup and configuration of the Developer Depot server
+* [[Tool evaluation|Evaluation of tools in the context of UAAL]] shows how each tool component is related to a set of use cases that realize the overall project objectives
+* [[Model repository|Model repository]] describes ideas for handling of model repositories
+-->
+* [[Tool icons|Tool icons]] is an overview of the icons used in the tools
+* [[Service Lifecycle|Service Lifecycle]] gives description of this cross-WP activity

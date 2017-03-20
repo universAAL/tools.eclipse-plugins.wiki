@@ -1,0 +1,53 @@
+== Role and benefits of this tool ==
+
+The AAL Studio provides an integrated development environment based on Eclipse for building applications and components using the universAAL execution platform. The AAL Studio makes it easier to get started with the AAL application development, and will make some of the development tasks more efficient. Also, it gives easier access to the resources from the Developer Depot needed by the developer.
+
+The AAL Studio tools created by universAAL are implemented as Eclipse plug-ins and provide integration with other AAL Studio tools (3rd party and those developed in universAAL). Also, some of the AAL Studio tool integrate with the server-side tools of universAAL (Developer Depot server and uStore). 
+
+While development of universAAL compliant applications and components can be done in any Java development using the libraries of the universAAL execution platform, use of the Eclipse with the AAL Studio tools is recommended because it simplifies the development.
+
+== Overview of functionality ==
+
+The functionality of the AAL Studio is provided by the individual tools that are installed within it, including wizards for creating projects, build tools for simplifying building and launching of applications, and modeling and transformation tools for making the development more efficient.
+
+For further details of the functionality, see the description on the wiki page for each tool listed for AAL Studio on the [[Home|overview page]].
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+
+The main prerequisites for the AAL Studio are:
+* Java SDK v1.7. The SDK must be installed as the first step.
+* Eclipse 3.7 (Indigo) SR2. While any of the 3.7 SR2 versions should work, the [http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/indigosr2 Modeling Tools] version is recommended because it has several required plugins pre-installed.
+
+'''Note: The rest of the prerequisites described below will be installed automatically and/or are available at the universAAL update site, so you can safely jump to the installation procedure below to proceed with the installation.'''
+
+In addition to Eclipse, the universAAL tools have some Eclipse plugins as additional prerequisites. The prerequisites are listed in detail under each of the tools, but all the  prerequisites are either provided through the update site of the developer depot (see next section) or installed automatically from the official Eclipse Indigo site. A quick summary of the prerequisites are provided below.
+
+The core AAL Studio tools require:
+* [http://eclipse.org/m2e/ m2eclipse Maven Integration] (installed automatically from the Eclipse Indigo update site when required). This tool is used in the building of AAL application projects, and automatically retrieves the required universAAL libraries from the Developer Depot.
+* [http://team.ops4j.org/wiki/display/paxrunner/Pax+Runner Pax Runner] (install from the [http://depot.universaal.org/eclipse-update/ Developer Depot update site]). PaxRunner is used to launch the AAL applications and the universAAL execution platform from the AAL Studio.
+
+The Developer Depot integration for AAL Studio require:
+* [http://www.eclipse.org/subversive/ Subversive SVN Integration] (installed automatically from the Eclipse Indigo update site when required). Subversive is used in the AAL Studio that import official example and community applications, and to publish open source AAL applications to external hosts. 
+
+To use the modelling and transformation support of the AAL Studio, you will need the following prerequisite tools:
+* [http://www.eclipse.org/modeling/mdt/papyrus/ Papyrus] (installed automatically from the Eclipse Indigo update site when required). Papyrus is used for the ontology and service modelling in AAL Studio.
+* [http://www.eclipse.org/gmt/mofscript/ MOFScript] (installed automatically from the [http://depot.universaal.org/eclipse-update/ Developer Depot update site] when required). MOFscript is used by the AAL Studio to transform ontology models to Java code.
+
+Note: The Pax Runner for Eclipse plugin has been reintroduced in the AAL Studio, as it is now available in an update version that works with Eclipse 3.7.
+
+=== Tool installation procedure ===
+
+The Eclipse Update Site for universAAL packages the AAL Studio tools for easy downloading and installation from Eclipse. The update site can be accessed from the built-in functionality of Eclipse. The update site is available at:
+[http://depot.universaal.org/eclipse-update/ http://depot.universaal.org/eclipse-update/]
+
+To install the universAAL tools, add the address of the update site to the list of update sites in Eclipse. This can be done by first selecting "Install New Software..." under the "Help" menu. In the dialog box that appears, select "Add..." at the top right, and fill in the dialog box that appears.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/addRepository.PNG]]
+
+As shown in the figure below, the update site organizes the available tools in two categories.
+* AAL Studio prerequisites: 3rd party tools that are required in order to run the AAL Studio tools
+* AAL Studio tools: the main tools of the AAL Studio developed in universAAL
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/InstallFromUpdateSite.png]]

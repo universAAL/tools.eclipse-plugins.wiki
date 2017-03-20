@@ -1,0 +1,65 @@
+== Role and benefits of this tool ==
+
+The AAL Studio Dashboard helps the developer to streamline the process of developing AAL services and ontologies based on universAAL. The Dashboard gives easy access to functionality of the other AAL Studio tools, and helps the developer in giving an overview of the development process and to activate the other tools at the right step in the process.
+
+All functions that the Dashboard gives access to can also be triggered from the individual tools in the AAL Studio, but using the Dashboard gives the developer a better overview and assistance in when to use which tool and functionality.
+
+== Overview of functionality ==
+
+The Dashboard is provided as an Eclipse view. It can be displayed by selecting "Open AAL Studio Dashboard" in the "AAL Studio" menu in Eclipse (it is also available under the "AAL Studio" category under "Show View -> Other..." in the Window menu).
+
+When developing with universAAL, two main artefacts are the '''AAL services''' that provide functionality to end users and/or other services, and '''ontologies''' that define the knowledge that will be shared and exchanged between the services. More information about these can be found in the [https://github.com/universAAL/platform/wiki Reference Documentation].
+
+The dashboard support the development processes for each of these two main artefacts. Each of the processes are divided into several steps, that can be completed sequentially using the Dashboard, and ends up with a finished application or ontology ready to be published. 
+
+The process for developing an AAL service is shown in the figure below:<br>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Dashboard_app.png]]
+
+In brief, the AAL service process support includes the following steps (enabled buttons in the view):
+* Create (project): Creates a Java project for developing an AAL Service using the [[Project and Item Wizards|Project Wizard]].
+* Import Example: Opens a dialog for importing existing projects using the [[Developer Depot Client#Import Example|Developer Depot Client]].
+* Create (java classes): Creates a Java class using the relevant for developing an AAL Service using the [[Project and Item Wizards|Item Wizard]].
+* Create (configuration) : Will create a new configuration file for for defining configuration parameters of the application using the [[Configuration Extractor|Configuration Editor]].
+* Open (configuration) : Will open an editor for defining configuration parameters of the application using the [[Configuration Extractor|Configuration Editor]].
+* Test conformance: Will start a dialog for selecting conformance test to run for the application using the [[Conformance tool]].
+* Build: Builds the application binary for the project using the [[Service/application project build|Build tool]].
+* Run: Runs the application using the [[Pax Runner|Pax Runner tool]].
+* Debug: Runs the application in debug mode using the [[Pax Runner|Pax Runner tool]].
+* Create and Edit: Opens the [[Developer Depot Client#Application Description Editor (for aalapp.xml file)|application description editor]], creating a descriptor file if not already present.
+* Package: Package an application (consisting of one or more parts) for publishing in uStore using the [[MPA packager|Application Packager]].
+* Publish to uStore: Publishes a packaged (binary) application to uStore using the [[Service/application project build|Build tool]]
+* Publish Open Source: Publishes the source code of the project to an (open source) SVN site using the [[Developer Depot Client#Upload Open Source|Developer Depot Client]].
+
+The process for developing an ontology contains fewer steps, and is shown in the figure below:<br>
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Dashboard_ontology.png]]
+
+The functionality of each of the available step in the ontology process is the same as for AAL services, with the following change and addition:
+* Create (project): Creates an ontology project including a UML model using the [[Ontology Project Wizard|Ontology Project Wizard]].
+* Transform: Generates Java source code for the ontology based on the UML model using the [[Model Transformation Tool|Model Transformation Tool]].
+
+From the Dashboard, the developer can determine where they are in development process, and can immediately see what options are available by looking at the box that corresponds to the current step. If, for example, all the Java-classes are finished, the developer can press the arrow "Build" and the application will be built, and will be ready for testing, running and debugging.
+
+In the current release, all enabled buttons represent steps that are supported (provided that all AAL Studio features are installed). Disabled buttons represent steps that may be supported in future releases. If only a subset of the AAL Studio tools have been installed, buttons representing uninstalled features will display a message telling which feature must be installed to enable tool support the step.
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+*All other AAL Studio plug-ins should be installed. 
+*Subversive
+
+=== Tool installation procedure ===
+The tool can be installed from the universAAL Eclipse update site. See: [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]].
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+| [http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav] (SINTEF)
+[http://forge.universaal.org/gf/user/adriann/ Adrian Norås] (SINTEF)
+|-
+! valign="top" | Contact point
+|Institute: [http://www.sintef.no/home/Information-and-Communication-Technology-ICT/ SINTEF ICT]<br>
+Department: [http://www.sintef.no/home/Information-and-Communication-Technology-ICT/Software-Engineering-Safety-and-Security/ Software Engineering, Safety and Security]<br>
+Phone: +47 73 593000<br>
+Contact person: [http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav]
+|}

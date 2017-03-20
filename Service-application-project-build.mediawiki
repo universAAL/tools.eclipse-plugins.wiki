@@ -1,0 +1,49 @@
+== Role and benefits of this tool ==
+
+This AAL Studio tool is intended for universAAL service developers. It automates the process of building a compatible universAAL project, by utilizing Maven arctifacts and Maven build mechanism.
+
+Project dependencies are resolved automatically in order to reduce incompatibility issues, since projects are build using universAAL compatible libraries. It also provides automatic uploading of implemented artifacts to local repositories.
+
+All tool actions can be performed manually, but it is recommended to utilize the tool for compliant reasons. An alternative description of how to manually do this can be found in the Developer Handbook: https://github.com/universAAL/platform/wiki/RD-Hello-World
+
+== Overview of functionality ==
+This plugin provides a safe way for building and running a universAAL service/application within Eclipse workspace. 
+
+Having based on the prototype skeleton projects by the Project and Items Wizards Tool, the developer implements his application according to universAAL standards. This tool is responsible for building the developed project using the appropriate libraries and dependencies for making a new universAAL compatible service/application binary. By building projects with this tool, the resulting jar files are deployed to the local or universAAL Maven repositories, in order to be published or reused by other universAAL projects/providers.
+
+Finally, this tool also has the capability to create automatically launch configuration files in order to be loaded by the Pax Runner plugin.
+
+Service/application developer should select the project that wants to build in the Eclipse workspace in order that the universAAL build, run and debug options become accessible, as in the following figure:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/AAL-Studio-Eclipse-Menu.jpg]]
+
+Then, the following pop-up window should appear after a successful build:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/SucessBuild.jpg]]
+
+The created jar is uploaded automatically to the local repository along with a pom file containing all project dependencies.
+
+If the application developer selects to run or debug his application, the plugin will create the appropriate launch configuration file and launch the Pax Runner plugin.
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+This tool has been developed and tested using Eclipse 3.7. Older versions (e.g. 3.5.2 and 3.6.) are not supported anymore.
+
+The m2eclipse plugin (integrated into the Eclipse IDE from version 3.7) is prerequisite for running this tool.
+
+For ensuring the smooth functionality of this tool, the Eclipse IDE should point to a Java SDK instead of JRE.
+
+=== Tool installation procedure ===
+The installation of this plugin is performed through the "Install new Software" option of the "Help" menu of Eclipse IDE. The universAAL eclipse update site should then be inserted (http://depot.universaal.org/eclipse-update/) in order to select the Service/Application build plugin. See [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details.
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+|[http://forge.universaal.org/gf/user/kgiannou/ Konstantinos Giannoutakis] (CERTH)
+|-
+! valign="top" | Contact point
+|Institute: [http://www.iti.gr/ CERTH-ITI]<br>
+Phone: +30 2311 257728<br>
+Contact person: [http://forge.universaal.org/gf/user/kgiannou/ Konstantinos Giannoutakis]
+|}

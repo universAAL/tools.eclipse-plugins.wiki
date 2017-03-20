@@ -1,0 +1,42 @@
+Open Health Tools [http://www.openhealthtools.com] has a set of open source projects that aims to simplify the development of healthcare information systems. Below is a list of the projects that have some kind of modelling or transformation/generation aspects. The complete list can be found here [https://www.projects.openhealthtools.org/servlets/ProjectList]
+
+Some of the projects utilize modelling and transformations:
+
+'''HL7 Tooling project [https://hl7tooling.projects.openhealthtools.org/]:''' The OHT HL7 Tooling Project is an open software development project which aims to provide second generation tools to support the HL7 version3 message modeling methodology. The toolset will be based on the Eclipse Platform and/or Eclipse Tools. The HL7 tools supporting the v3 message modeling methodology will be designed to be an integral part of a wider suite of tools covering conformance/testing, clinical modeling and terminology maintenance. The project charter identifies the various components and the tooling framework. 
+**OHT approved charter project to deliver second generation HL7 v3 message modeling tool in Eclipse Platform.
+**Internal Architecture based on Eclipse Modeling Framework.
+**Graphical Editor using Eclipse Graphical Modeling Framework.
+**Model 2 Model using Eclipse openArchitectureware [http://www.openarchitectureware.org/]
+
+'''Model Driven Health Tools (MDHT) [https://mdht.projects.openhealthtools.org/]:''' 
+**Promote interoperability and shared artifacts between related healthcare standards and standards development organizations (SDOs), including HITSP, HL7, X12 and NCPDP    
+**Enable healthcare SDOs and implementers to develop localized specifications derived from information and behavioral models
+**Deliver a common modeling framework and tools that support seamless integration of design, publication, and runtime artifact creation
+**Use modeling languages based on adopted industry standards, especially those from the OMG, including:
+***Unified Modeling Language (UML)
+***Object Constraint Language (OCL)
+***Ontology Definition Metamodel (ODM) that includes RDF and OWL
+**Maintain a close working relationship with the Eclipse Model Development Tools (MDT) project:
+***Use open source implementations of metamodels for adopted modeling languages
+***Deliver modeling extensions and tooling extensions for healthcare applications
+**CDA Tools (cda) — Design and implement CDA templates [https://mdht.projects.openhealthtools.org/cda/index.html]
+**RIM Core Tools (core) — Core framework tools for modeling RIM-based design in UML [https://mdht.projects.openhealthtools.org/core/index.html]
+
+'''Open Code System Service [https://opencodesystemservice.projects.openhealthtools.org/]:'''Implementation of the HL7 CTS 1 service. No transformation
+
+'''OpenEHR Model Browser [https://openehr-model-browser.projects.openhealthtools.org/]:''' No transformations identified...
+**It uses the Eclipse Modeling Framework to build the underline model, reading resources in XML format. It consists of:
+*** a repository explorer: you can browse model in the project, after having defined the archetypes and templates root folders.
+*** an archetype viewer, with and a advanced ADL source viewer (syntax highlighting, navigation with hyperlinks, outline) and an HTML rendering, through a pluggable XSL transformation.
+*** basic "repository-level" validation: checks for invalid references between models and invalid inheritance.
+*** advanced search function: you can search for models in your workspace using model id, cross-references, ontology content...
+
+'''Open Health Workbench''' [https://openhealthworkbench.projects.openhealthtools.org/]:The Open Health Workbench is the open-source subset of the clinical modeling and data standards tooling platform used by the English National Health Service. B2 International developed the Open Health Workbench in close cooperation with the English National Health Service to improve their real-world HL7 version 3 implementation issues. As the primary adopter of HL7 v3, NHS Connecting for Health is particularly well-suited to identify tooling to improve their message development tasks. Uses transformation to create HL7 messages from UML models.
+
+'''PHI Technology''' [https://phi-technology.projects.openhealthtools.org/]: EXTremely interesting workbench for UAAL. Erlend will sign a EULA and assess the software together with T3.1
+* Downloading: [http://support.italtbs.com/wiki/index.php/Phi-Technology#DOWNLOADING_and_assessing]
+
+'''Project STEPSTONE''' [https://stepstone.projects.openhealthtools.org/]: May sound like a super-confidential project described by John le Carré, but it isn't. Its a OHT project that "... began as a collaborative effort between IBM and the University of Florida to provide a reference implementation for device-driven patient monitoring services at the University’s “Gator Tech Smart House”  laboratory. It builds on Eclipse SODA to provide a stepping stone for those looking to build health and wellness solutions using embedded technology, service oriented architecture, and open standards.
+Stepstone leverages the OSGi standard for Java to enable dynamic interaction with medical devices and their integration with backend systems and processes.
+The project is primarily divided into two separate applications, the edge and the backend. The edge code is designed to run on a wide range of devices and serves as a gateway for device data to the backend. The backend is provided as a sample app for use during development...using Server-Side Equinox to provide the same dynamic application framework found on the edge."
+* For more information on getting started with the Eclipse version, please see [http://wiki.eclipse.org/OHF_SODA_Stepstone]

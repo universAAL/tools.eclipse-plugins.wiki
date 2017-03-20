@@ -1,0 +1,8 @@
+This section should record the conclusions and the achivements of the team dealing with the Lifecycle management
+
+Main parts:
+* [[AAL Space Lifecycle|AAL Space Lifecycle]]
+* [[AAL Service Lifecycle|AAL Service Lifecycle]]
+* [[AAL Application Lifecycle|AAL Application Lifecycle]] within the AAL Node
+* [[AAL Application|AAL Application]] - structure of the .uapp file and its descriptor
+* [[AAL Service|AAL Service]] - structure of the .usrv file and its descriptor

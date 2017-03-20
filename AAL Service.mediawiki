@@ -1,0 +1,16 @@
+== Introduction ==
+
+== File Structure ==
+The usrv file is encapsulation of one or more uapp files
+
+The ''<service_name>.usrv'' file is a zip-format package containing the following folders and files:
+* ''config'' - directory, containing configuration files
+:: ''<service_name>.xml'' - descriptor
+:: other config files, if any
+* ''license'' - directory, containing copies of the license agreements accompanying the application.
+:: license files in plain text format, so that they can be displayed to the user with request for acceptance. Referred in the descriptor
+* ''doc'' - directory containing the application documentation
+* ''bin'' - directory, containing the binaries of the service
+** ''<appN_name>.uapp'' - the uapp package of the application, included in this service. One for each application
+
+== Descriptor ==

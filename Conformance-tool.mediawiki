@@ -1,0 +1,106 @@
+== Introduction ==
+The goal of the tools for design and development is to enable developers to easily develop universAAL compliant AAL services and reuse existing universAAL platform services that are shared within the developer community. These tools will be part of the AAL Studio environment within universAAL.
+
+'''Conformance tools''' are part of these tools and pretend to give support in software development process by considering the following area of interest:
+<!-- * Design: tool able to validate the design model. -->
+* Implementation: tool able to analyse the code and highlight specific rules.
+* Test: tool able to automatically run the unit test and report the results.
+* Deploy: tool able to run custom test during the deployment phase.
+
+Figure 1 reports an overall view for the conformance tools. Next  paragraphs provide a brief introduction for the different area of conformity.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/matrix_interest_new.jpg]]
+
+''Figure 1. Matrix of interests of the Conformance tools''
+
+<!-- == Conformance Tool – Design Phase ==
+In the design phase, the Domain Specific Language (DSL) tool will provide meta-models for the design of AAL services. It will be carried out by Eclipse Modelling Framework (EMF) by means of new UML profile and/or custom DSL definition. One of the EMF components is called Validation Framework (VF), which provides a generic and extensible framework for defining constraints on EMF meta-models and for checking models against those constraints. 
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Checking process.jpg]]
+
+''Figure 2. Checking process for the design phase with the Conformance tools''
+
+===Selected tool===
+For the future it will selected the right tool
+[[EMF validation Fw | Validator in details]] -->
+== Conformance Tool – Implementation and Test Phase == 
+In the implementation and test phase, the conformance tools provide all necessary to guarantee that the code adhere to some constraints:
+* Naming convention check: Provide support to check convention infringement in naming definition, i.e. long names or abbreviations.
+* Programming style check: Support to adopt specific convention in coding, i.e. correct use of brackets, white spaces or indent.
+* Programming problems: Support to find dead code, incorrect logical statements, duplicate code or tenuous code.
+
+Based on this objective, various plugins have been adopted to be used within universAAL project.
+
+==Conformance Tool plugin in action==
+Conformance Tool universAAL plugin can be started by pressing "Test Conformance" button in dashboard:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Dashboard_-_Conformance.png]]
+
+or using "Test for conformance" command in AAL Studio menu.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Menu_-_Conformance.png]]
+
+Choose the project you want to analyze by selecting it in Project Explorer/Package Explorer on the left of the Eclipse workarea and then the test you would like to run, choosing the appropriate plugin.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Conformance_-_Plugins.png]]
+
+The test starts and you can monitor progresses; the test is executed:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Conformance_-_test_progress.png]]
+
+and then the final report is created.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Conformance_-_report_creating.png]]
+
+The report is finally visualized and you can benefit from the analysis results.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/CT_analysis_results.png]]
+
+===Selected tool===
+<!-- [[Sonar in detail | Sonar in detail]] (SONAR tool is no more available) -->
+
+[[FindBugs | FindBugs in detail]]
+
+[[Checkstyle | Checkstyle in detail]]
+
+[https://github.com/universAAL/maven/wiki/Directives universAAL Code Directives in detail]
+
+== Conformance Tool – Deploy Phase ==
+Before deployment onto uStore the developer must make sure that the structure of the project complies to universAAL guidelines so it can be used to compose an AAL application. This requires the presence of certain files and in a specific structure. This part of the conformance tools makes sure everything is present and in the correct form. In particular it can check:
+* directory structure
+* required resources
+* license file
+* launching scripts
+
+===Selected tool===
+No existing plugin has been reused for this feature. By using Eclipse Plugin Development facilities it is possible to directly analyse the contents of a project, so a custom solution was developed to check this.
+
+Note however that there is a similar tool that was developed in universAAL for checking this type of guidelines: [https://github.com/universAAL/maven/tree/master/plugins/uaalDirectives-maven-plugin universAAL uaalDirectives-maven-plugin]. This is a Maven plugin and it is tailored to project universAAL developers, therefore it may not be 100% suitable to 3rd party external future developers. By using the conformance tool instead, developers can check only what they need and see the results directly in Eclipse, without even using Maven.
+
+<!-- == Integration of [http://depot.universaal.org/hudson/job/support/org.universAAL.support$uaalDirectives-maven-plugin/ws/target/site/plugin-info.html universAAL Support uaalDirectives-maven-plugin] ==
+The current [[Conformance tool - Checks list | Checks list]] is available for reading and suggesting new desidered check(s) (in continuous update). 
+This tool allows the execution of the ''uaalDirectives-maven-plugin'', developed by the Support team. The results of runned tests are showed in a graphical way, helping you to understand if something is not adherent to universAAL conventions and suggesting the way to correct it.-->
+
+<!-- == Developers and contact point ==
+{| border="1" cellpadding="4" 
+|- valign="top"
+! scope="row" | Developers
+| [http://forge.universaal.org/gf/user/manlio/ Manlio Bacco] (CNR-ISTI)
+[http://forge.universaal.org/gf/user/alfiva/ Alvaro Fides] (UPVLC)
+|- valign="top"
+! scope="row" | Contact point
+|[http://forge.universaal.org/gf/user/manlio/ Manlio Bacco] (CNR-ISTI)
+|} -->
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+|[http://forge.universaal.org/gf/user/manlio/ Manlio Bacco] (CNR-ISTI)<br>
+[http://forge.universaal.org/gf/user/alfiva/ Alvaro Fides] (UPVLC)<br>
+[http://forge.universaal.org/gf/user/fedez1879/ Federico Volpini] (CNR-ISTI)
+|-
+! valign="top" | Contact point
+|Contact person: [http://forge.universaal.org/gf/user/manlio/ Manlio Bacco]<br>
+Institute: [http://www.isti.cnr.it/index.php ISTI-CNR]<br>
+phone: +39 050 621 2958
+|}

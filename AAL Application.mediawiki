@@ -1,0 +1,142 @@
+== Introduction ==
+
+This section describes the file structure and the formal descriptor of an AAL Application (uapp file).
+
+The SVN folder [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp] contains the XML Schema descriptor (/config/UAAL-UAPP.xsd) and the presentation of the HWO (Help weh outdoor) components.
+
+The following section of this Wiki page are attempt to provide more extended description of the uapp file structure and descriptor. However it is possible that they do not reflect the last status of the XML Schema descriptor.
+
+== File Structure ==
+
+The ''<app_name>.uapp'' file is a zip-format package containing the following folders and files:
+* ''config'' - directory, containing configuration files
+:: ''<app_name>.xml'' - descriptor
+:: other config files, if any
+* ''license'' - directory, containing copies of the license agreements accompanying the application.
+:: license files in plain text format, so that they can be displayed to the user with request for acceptance. Referred in the descriptor
+* ''doc'' - directory containing the application documentation
+* ''bin'' - directory, containing the binaries of the application
+** ''<partN_name>'' - directory, containing the binaries of a specific application part. One for each part as referred in the descriptor
+::: deployment and execution units (bundles, install packages, ...) of this application part. Individual files are referred in the descriptor
+
+== Descriptor ==
+
+The descriptor is xml-based file providing information about the application and its parts.
+Complex structures are given at the end of the section
+
+The working copy of the XML Schema Descriptor is located [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp/config/AAL-UAPP.xsd here].
+
+The descriptor should contain:
+
+# <tt>uaal-app</tt> - General section, describing the application as whole
+
+:* <tt>uapp</tt> - Basic information about the application
+::: <tt>name</tt> - The name of the application, e.g. Nutritional Advisor
+::: <tt>version</tt> - Application version in <tt>version</tt> structure
+::: <tt>appId</tt> - Application ID, e.g. org.uaal.service.nutrition-advisor
+::: <tt>description</tt> - Free text describing the application
+::: <tt>multipart</tt> - defines if the application contains indicidual parts, that can be deployed on separate AAL Nodes (true/false)
+::: <tt>tags</tt> - Comma separated tags, e.g. nutrition, healthy eating, ...
+::: <tt>applicationProvider</tt> - Information about the application vendor
+:::: <tt>organizationName</tt> - Name of the application vendor
+:::: <tt>certificate</tt> - URL to the security certificate, optional
+:::: <tt>contactPerson</tt> - 
+:::: <tt>email</tt> - Email address of the contact person
+:::: <tt>webAddress</tt> - URL to the website of the application vendor, optional
+::: <tt>licenses</tt> - Application licenses
+:::: <tt>license</tt> for each license
+::::: <tt>category</tt> - Category of the license. Possible values: <tt>ApplicationLicense</tt> (created by the developer with his own terms) or <tt>ExternalLicense</tt> (required by some parts of the application, to be used with licenses like GPL, AGPL ....)
+::::: <tt>name</tt> - Name of the license, e.g. <tt>EULA</tt>, <tt>Runtime LA</tt> etc.
+::::: <tt>link</tt> - Reference to location of the license text. Could be the name of the file in the <tt>licenses</tt> subdirectory in format <tt>file://<file_name></tt> or URL as HTTP link <tt>http://<URI></tt>
+:::: <tt>sla</tt> - Reference to the location of the SLA text. Could be the name of the file in the <tt>licenses</tt> subdirectory in format <tt>file:<file_name></tt> or URL as HTTP link <tt>http:<URI></tt>
+::: <tt>isFree</tt> - defines if the application is provided for free. Possible values <tt>true</tt> or <tt>false</tt>
+::: <tt>paymentModel</tt> - to be elaborated as part of this descriptor or as separate file in <tt>licenses</tt> folder
+::: <tt>chargingModel</tt> - to be elaborated as part of this descriptor or as separate file in <tt>licenses</tt> folder
+::: <tt>applicationProfile</tt> - link to the AALAppSubProfile ontology
+
+:* <tt>applicationCapabilities</tt> - Describes what the application offers as list of name/value pairs.
+:::: <tt>capability</tt> - Describes each capability. Properies <tt>name</tt> and <tt>value</tt>.
+
+:* <tt>applicationRequirements</tt> - Describes the general application requirements (i.e. requirements to the AAL Space).
+:::: <tt>requirement</tt> - Describes each requirement in <tt>reqirement</tt> structure.
+
+<ol start="2">
+<li><tt>applicationPart</tt> - describes individual application parts</li>
+</ol>
+
+:* <tt>part</tt> - for each part. Property <tt>name</tt>, e.g. <tt>part1</tt>
+:: <tt>partRequirements</tt> - Describes the requirements of this specific appPart (i.e. requirements to the target AAL Node).
+
+:: <tt>deploymentUnit</tt> - descriptioin of the single units, only one of the subparts allowed
+::: <tt>id</tt> - identification of the unit
+::: <tt>containerUnit</tt> - container specific description. Available containers: "karaf" (operating, for OSGi-based apps), "android" (to be developed, for Android nodes), and others like "tomcat", "felix"... that need to be discussed
+:: <tt>executionUnit</tt> - description of tools, scripts etc. needed to execute the given deployment unit, optional
+::: <tt>configFiles</tt> - list of configuration files
+
+=== End of the descriptor ===
+
+Used structures (complex types) and taxonomy
+
+
+
+Description of Android container:
+: <tt>name</tt> - (Symbolic)Name of the deplyment unit e.g. "Help-when-outdoor-servlet"
+: <tt>description</tt> - free text description
+: <tt>location</tt> - file/URL of the unit
+
+
+
+
+
+;<tt>version</tt>
+: <tt>major</tt> - number, e.g. 1
+: <tt>minor</tt> - number, e.g. 0
+: <tt>micro</tt> - number, e.g. 2
+: <tt>string</tt> - string, e.g. SNAPSHOT  (Is this relevant for official releases?)
+
+;<tt>requirement</tt>
+: <tt>name</tt> - name (or header) of the requirement, e.g. os, aalSpace.class, os.linux.kernel
+: <tt>values</tt> - a list of values (define the separator), e.g. WindowsXP, Windows7
+: <tt>relation</tt> - possible values <tt>eq</tt> (default), <tt>gt</tt>, <tt>ls</tt>, <tt>ge</tt>, <tt>le</tt>, <tt>ne</tt> for equal, greater than, less then, greater or equal, less or equal, not equal
+: <tt>allValuesMatch</tt> - If all values should be matched. Default <tt>true</tt>
+: <tt>optional</tt> - not critical for rejection, but useful for indicating better match. Possible values <tt>true</tt> or <tt>false</tt> (default). 
+
+=== to be elaborated ===
+: <tt>serializedManifest</tt> - to be checked with Saied if there will be one section with all dependencies, or individual subsection for each dependency
+: <tt>serializedDependency</tt>
+: <tt>paymentModel</tt>
+: <tt>chargingModel</tt>
+: Android deployment mechanism
+
+
+=== Capabilities ===
+The capabilities name/value pairs are a subset of the requirements name/value pair
+
+=== Requirements ===
+!A taxonomy of basic requirements to be defined
+The requirements can be extended to meet specific needs. However we define a list of basic requirements that should be processable by each AAL platform. 
+
+;<tt>aal.target-space.category</tt>
+HomeSpace, HospitalSpace, MarketSpace, CarSpace
+;<tt>aal.target-space.version</tt> 
+major.minor.micor-build formated
+;<tt>aal.mw.version</tt> 
+;<tt>aal.required-ontology</tt> 
+comma separated list of ontologies e.g. "ont.profile, ont.phWorld"
+;<tt>aal.target.container.name</tt> 
+Container for which the application is designed, e.g. OSGi, .NET, Android, Tomcat...
+;<tt>aal.target.container.version</tt> 
+Version of the container specification e.g. 4.2. for OSGi
+;<tt>aal.target.deployment-tool</tt> 
+Tool/schema used for deployment. Possible options for the moment: "karaf" for OSGi container; and "uCC" for (pure)Android container. The last is just a project
+
+
+;<tt>aal.os.name</tt>
+Name of the required OS: Android, iOS, Linux, Windows2k, Windows7, WindowsXP...
+;<tt>aal.platform.name</tt>
+name of the required application platform: Java, .Net
+;<tt>aal.device.features.audio</tt> 
+describes a device with audio capabilities
+;<tt>aal.device.features.visual</tt> 
+describes a device with video capabilities
+...

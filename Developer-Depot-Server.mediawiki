@@ -1,0 +1,65 @@
+'''Please note!''' The home page of the Developer Depot is found at: [http://depot.universaal.org]. <br/> 
+The home page is the main page to look for the resources provided by the Developer Depot, while this wiki page only provides background information about the role and functionality of the depot. 
+
+== Role and benefits of this tool ==
+The Developer Depot Server hosts resources needed for developers of AAL applications to get started developing using universAAL. The Depot aims at providing a powerful archive for developers embracing the universAAL platform. The Depot provides common repository functionality such as upload, download, search, and removal of binary and source code resources (depending on level of access). The developer will interact with the Depot either accessing the server directly or by using tools in the AAL Studio that interact with the Depot. 
+
+While the Developer Depot hosts the official platform, examples and documentation, it is not intended as a general hosting facility for community open source AAL applications. The Depot do however provide a facility that will list universAAL compliant open source community projects, with structure description of the projects and links to where they are hosted.
+
+We choose to adopt Sonatype Maven Nexus Repository [http://nexus.sonatype.org/] open-source edition as the implementation for the binary resource facilities of the Developer Depot Server.
+
+By using a Maven server such as Nexus, we also enable transparent access to the platform binary distribution from the AAL Studio environment, so that for projects set up by the AAL Studio tools required libraries are automatically downloaded during build.
+
+For issue tracking and forum, we chose to use GForge Community Edition [http://gforge.org/gf/].
+
+The source code is available at [github.com github].
+
+== Overview of functionality ==
+The Developer Depot Server provides hosting for the universAAL runtime platform, tools, and other useful resources for AAL application developers. The content includes: 
+*The universAAL runtime platform (binary distribution)
+*The AAL Studio developer tools (binary distribution)
+*Source code for runtime platform, tools and example code
+*Developers handbook and tools documentation (wiki)
+
+For AAL application developers, the Developer Depot provides facilities for:
+*Downloading and searching the binary distribution of the runtime platform through Maven. These resources are also used automatically by projects created through the AAL Studio
+*Downloading and installing of the AAL Studio through the Eclipse Update Site
+*Read access to the source code through the Subversion repositories (requires registration)
+
+For the contributing platform developers, the servers in addition provide:
+* Subversion access for updating and managing the source code
+* Maven upload and removal of artefacts for the runtime platform
+* FTP access for management of the Eclipse Upate Site and the homepage of the Developer Depot
+* write access to the documentation wikis
+
+The above functionality is provided through a GForge server (for SVN and wiki) and a Nexus server (for Maven).
+
+== Installation guide ==
+For users of the Developer Depot, no server-side installation is required in order to use the Depot. Instead, this section provides information for application developers in order to start interacting with Developer Depot Server. The Depot can be accessed by browsing the following URL: [http://depot.universaal.org].
+
+=== Prerequisites and Dependencies ===
+There are several approaches for accessing the resources of the Developer Depot Server. For some of these, installation of a client side tool is required, while other require no installation:
+#Nexus Web interface: There are no prerequisites to using the web-based interface beyond a javascript-enabled browser [http://depot.universaal.org/nexus/index.html#welcome]
+#AAL Studio tools: Several of the tools of the AAL Studio access resources of the Developer Depot, including the Project and Item Wizards, Service/Application Project Build, and Developer Depot Client. The installation of these are explained under [[AAL Studio overview and installation|AAL Studio overview and installation]].
+#Maven tool: Maven can be used in order to download or upload artifacts. Maven tool needs to be installed and properly configured, please refer to the official page at the following URL: [http://maven.apache.org/users/index.html].
+
+===  Installation Procedure ===
+N/A
+
+== Known remaining limitations and problems  ==
+N/A
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+|[http://forge.universaal.org/gf/user/gforgeadmin/ Andreas Braun] (Fraunhofer IGD)<br>
+[http://forge.universaal.org/gf/user/alexandermarinc/ Alexander Marinc] (Fraunhofer IGD)<br>
+[http://forge.universaal.org/gf/user/timdutz/ Tim Dutz] (Fraunhofer IGD)<br>
+[http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav] (SINTEF)
+|- 
+! valign="top" | Contact point
+|Institute: [http://www.igd.fraunhofer.de/ Fraunhofer IGD]<br>
+Department: [http://www.igd.fraunhofer.de/Institut/Abteilungen/Interaktive-Multimedia-Appliances Interaktive Multimedia Appliances]<br>
+Phone: +49 6151 155-230<br>
+Contact person: [http://forge.universaal.org/gf/user/gforgeadmin/ Andreas Braun]
+|}

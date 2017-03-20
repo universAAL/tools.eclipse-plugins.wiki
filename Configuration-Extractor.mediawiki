@@ -1,0 +1,109 @@
+{{PageNavigate
+|Project=[[Home|Tools wiki]]
+|Cr=[[Configuration Extractor|Configuration Extractor]]
+|Prev=[[Uaaltools:Conformance tool|Conformance Tool]]
+|Next=[[Log Monitor|Log Monitor]]
+}}
+<br>
+<div style="background: white; border: 4px solid rgb(0, 255, 0); padding: 2px">'''The Configuration Extractor is supported by MW &lt;=1.3 of universAAL. For any newer MW please use the [[Configuration Editor|Configuration Editor]]'''</div>
+== Role of this tool ==
+The Configuration Extractor (Eclipse Plug-In, CE) supports the developer by creating configuration information for the integration of new AAL application into the AAL environment. By integration we mean all steps that must be done to get the new AAL application working in the AAL space. This integration process starts with the first ideas of needed AAL application followed by searching them at the uStore, simulation of the AAL space with these new services, buying and downloading them. After that the installation, configuration and personalisation process follow. The integration process ends with maintaining the AAL services and the AAL space.
+
+The Configuration Extractor helps the developer to extract self-defined configuration comments from his source code. The idea is that all AAL application values which configure the software to make it runnable in the AAL environment are marked in the source code. This gives the possibility to generate a configuration file that can be used during the installation with the uCC. It can read the defined values from the configuration file and set properties for them.
+
+== Overview of functionality ==
+=== configuration comments ===
+The self-defined configuration comments that the CE uses can be auto-completed using Eclipse templates. To add a new comment the developer just starts typing and then press [CTRL]+[SPACE] twice. A menu shows up with all possible completion options. 
+Furthermore there has to be one main configuration comment with general information about the application:
+
+<pre>
+//Configuration Extractor: Define the usecase configuration
+//$$ucconfig $ucname "UC_NAME" $versionnr "VERSION_NR" $author "AUTHOR"
+</pre>
+
+There are three different comments you can use for the configuration.
+
+==== Variable ====
+A variable defines some values that should be configurable during installation time. It is possible to define the name and the type (int, string, boolean) as well as a label and hover text. 
+<pre>
+//Configuration Extractor: Define a new variable
+//$$variable $name NAME $type int $label "LABEL_TEXT" $hover "HOVER_TEXT"
+</pre>
+
+==== Panel ====
+In a panel variables can be group. Here is an example for the panel comment.
+<pre>
+//Configuration Extractor: Define a new panel
+//the following variables will be located in this panel
+//$$panel $caption CAPTION_TEXT
+</pre>
+
+==== Ontology Panel ====
+An ontology panel is a panel that can be used for the configuration of an ontology concept. Therefore, the developer defines a name and a domain for the ontology concept. The following variables will be located in this panel, so these variables will be properties of the ontology concept. A comment looks like this: 
+<pre>
+//Configuration Extractor: Define an Ontology Panel
+//$$ontologypanel $caption "CAPTION" $name NAME $domain DOMAIN $label "LABEL_TEXT" $hover "HOVER_TEXT"
+</pre>
+
+After all needed configuration comments are inset; you can run the CE. It can be started in the dashboard, the context menu (AAL Studio, export the configuration) or by clicking the related icon. 
+
+By clicking one of these buttons at the top you can either select one workspace project to use or a project directory manually to extract the configuration parameters. After the configuration is extracted there will be a tree on the left in which your panels are root items and the variables are subitem. Now you can rearrange them as you wish. If you select a node in the tree, on the right side an overview of the parameters for this variable or panel are shown and can be edit. 
+
+If you have set everything, you can have a look in the OWL source of your configuration comments by clicking the button on top. To export the configuration comments to an OWL file, there is also a button at the top. During the project is exported, the UID generated for your configuration will be saved in your code directly below the use case configuration item so you can see the UID used in the namespace of your ontology. 
+
+From the OWL file the uCC generates a GUI in which the users can set the previously defined comments. Afterwards the uCC stores a property file with this user input. It will be accessed by the AAL application during runtime in order to get the values.
+
+=== Screenshoots ===
+Here are some screenshots of the configuration extractor
+<br><br>
+The configuration extractor gui when the plugin is started:<br>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Ce_start.jpg]]
+<br><br>
+The configuration extractor gui when a project es opened:
+<br>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Ce_project_open.jpg]] <br>
+<br><br>
+The configuration extractor gui when the expert mode is opened:
+<br>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Ce_expert.jpg]] <br>
+<br><br>
+
+
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+* No dependencies on other universAAL plugins. 
+* The Configuration Extractor was tested with Eclipse 3.7.1, Java 6 and 7, Windows 7 32bit and 64bit.
+* It does not work with Eclipse Galileo (3.5) !
+
+=== Tool installation procedure ===
+* Download and compile: http://gforge.universaal.org/svn/uaaltools/trunk/ConfigurationExtractor
+* or download only the compiled plug-in 
+* or just install the uAAL Tools
+* Use the Configuration Extractor
+* optional: Add the CE Templates to your Eclipse for auto completion (Window - Preferences - Java - Editor - Templates - Import)
+
+== Release history ==
+
+{{ToolsReleaseTimetable}}
+
+=== Release for D3.1-C ===
+
+{| border="1" cellpadding="2" 
+|- valign="top"
+! scope="row" width="30%" | New features implemented
+| width="70%" | Use comments in your code to configure the usecase
+Generate an OWL ontology file containing the configuration parameters
+|- valign="top"
+! scope="row" | Limitations and problems fixed
+| Integration into the dashboard
+|- valign="top"
+! scope="row" | Known remaining limitations and problems
+| Panels cannot contain any panels, only variables
+No possibility of configuring some kind of list which can contain multiple ontology concepts
+|- valign="top"
+! scope="row" | Features not yet implemented
+| Panels can contain any panels, only variables
+possibility of configuring some kind of list which can contain multiple ontology concepts
+|}

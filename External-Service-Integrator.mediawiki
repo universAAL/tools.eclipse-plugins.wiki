@@ -1,0 +1,52 @@
+== Role and benefits of this tool ==
+This AAL Studio tool provides the necessary code snippets for importing external SOAP web services into an AAL application. This tool will be useful for application developers when integrating external services into universAAL, since it will save a lot of development time because they do not have to deal with the interaction with WSDL files.
+
+== Overview of functionality ==
+The application developer is able through the AAL Studio menu to select to integrate an external service to universAAL platform. The supported external services are SOAP web services that have online WSDL descriptions (both WSDL1.1 and WSDL2.0) In the background, the tool parses the online web service definition and extract all the operations, Inputs/Outputs, Documentation and grounding information of the service. The underlying mechanism for parsing all the required information is the Internet Gateway developed in the Remote Interoperability Expert Group.
+
+The tool is accessible through the AAL Studio menu and the "Import WSDL description" option. The new popup window will ask for an online valid WSDL description:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/ImportWSDL.jpg]]
+
+When the developer enters the URL and presses OK, the definition is parsed in the background and the web service operations along with the corresponding inputs and outputs are displayed.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/WsdlOperations.jpg]]
+
+The user can navigate through the available web service operations and can test the invocation of them:
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/InvokeWSDL.jpg]]
+
+For creating the web service client the developer should select the "Create Web Service Operation client" button. This option will create a new universAAL application (with name the same of the imported WSDL operation). This project contains all the necessary code for invoking the selected web service operation.
+
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/CreatedProject.jpg]]
+
+For invoking the web service operation, the developer should fill in the web service input values in the Java method "fillInInputValues" created by the tool, e.g.
+<pre>
+// TODO: add input value for input parameter: day
+addInputValue(input.getHasNativeOrComplexObjects(), "day", "yourValue");
+</pre>
+and then call the invokeWebService() method. The output values of the web service operation can be obtained with the "getOutputValue" method of the generated class.
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+Internet Gateway (WP2).
+
+All 3rd party libs can be found in the lib folder.
+
+=== Tool installation procedure ===
+The installation of this plugin is performed through the "Install new Software" option of the "Help" menu of Eclipse IDE. The universAAL eclipse update site should then be inserted (http://depot.universaal.org/eclipse-update/) in order to select the Coding Assistant tool plugin. See [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details.
+
+== Known remaining limitations and problems ==
+* The current implementation does not support web services with arrays as inputs/outputs.
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+|[http://forge.universaal.org/gf/user/kgiannou/ Konstantinos Giannoutakis] (CERTH)
+|-
+! valign="top" | Contact point
+|Institute: [http://www.iti.gr/ CERTH-ITI]<br>
+Phone: +30 2311 257728<br>
+Contact person: [http://forge.universaal.org/gf/user/kgiannou/ Konstantinos Giannoutakis]
+|}

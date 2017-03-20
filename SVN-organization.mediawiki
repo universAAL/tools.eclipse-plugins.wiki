@@ -1,0 +1,46 @@
+Under the master, there should be one folder for each deployable feature we create (e.g. for each Eclipse feature). Within this folder there will usually be several Eclipse projects; e.g. one for each of the the plugins of the feature, and one for the Eclipse feature project).
+
+
+== About the transformations folder ==
+
+This folder will contain transformations and a transformation command plugin which makes the transformations available in the Eclipse environment, e.g. as menus. Also, the folder contains the Eclipse feature project for the transformations.
+
+In "universAAL Studio" many features will utilize transformations. Either as a model-to-model (m2m) or model-2-text (m2t) functions. Transformations will be made available whereever it can simplfy and / or improve the process of creating software.
+
+In this substructure, more information about the relevant transformation tools and their applications are documented.
+
+*[[Transformations in OpenHealthTools|Transformations in OpenHealthTools]] 
+*[[Transformations from OWL (to UML)|Transformations from OWL (to UML)]]
+*more to come..
+
+
+
+
+Required plugins and tools: the projects uses the MOFscript tool, which can be installed from the update site at:
+[http://download.eclipse.org/modeling/gmt/mofscript/update/]
+
+== About the profiles folder ==
+
+This folder will contain UML profiles for use in universAAL as Eclipse plugin projects. Also, the folder contains the Eclipse feature project for the profiles.
+
+Prerequisites: the UML profiles are defined as plugins for the Papyrus UML tool. In the Eclipse Modeling Tools package version of Eclipse, Papyrus can be installed from "Install Modeling Components" under the Help menu.
+
+
+== About the update site folder ==
+
+This folder contains an Eclipse update site project. This project will refer to the features defined in the other folders, and will be used to build the Eclipse update site for the the tools.
+
+
+== About the dashboard folder ==
+
+This folder contains the Eclipse projects that define the dashboard(s) supporting the developer in process of building universAAL artifacts, such as AAL services and plugins for the platform.
+
+
+== About the sketch folder ==
+
+This folder is a temporary location for prototyping of user interfaces for different universAAL tools. User interface files that can be reused in the implementation will later be moved to the folders and projects for the correct tools.
+
+
+== About the wizard folder ==
+
+This folder contains the project that realizes the plugins for creating projects and items from wizards, and also contains another project representing the feature that packs the plugins. Both the New Project wizard and the New Item wizard are implemented in the same project. It depends on the Maven plugin for Eclipse [http://m2eclipse.sonatype.org/update/]

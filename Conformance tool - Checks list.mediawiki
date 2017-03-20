@@ -1,0 +1,14 @@
+== ALREADY IMPLEMENTED ==
+* Activator class presence (optional)
+* Maven nature of project
+* Compliance to uAAL guidelines for Group ID and Name ID
+* OSGI bundle verification 
+
+== UNDER EVALUATION (feasibility and complexity) ==
+* uAAL wrapper classes are referenced from Activator 
+* If UI is used, check that an initial dialog is present
+* UI – UI responses are properly handled under every situation
+* In apps, multimedia resources should not be present in project code or be relayed to Resource Server
+* Service – all profiles are registered and handled by handleCall()
+* Service – requests are properly handled under every situation
+* uAAL applications are compliant with the format expected by uStore

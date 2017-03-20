@@ -1,0 +1,54 @@
+== Role and benefits of this tool ==
+
+The Coding Assistant tool makes it easy for a developer to get started developing universAAL application since:
+* it is an Eclipse plugin that presents the ontologies that can be used by the developer as a separate view.
+* allow the easy completion of universAAL specific terms (like URIs).
+
+== Overview of functionality ==
+
+This plugin provides the available universAAL ontology (OWL) files that developer can use. The tool connects to Ontology Repository in order to retrieve the ontology files and store them locally. The tool uses the OWL files of the ontologies as input in order to provide a view that will contain a tree represenation of the ontologies. For each OWL file the plugin depicts (through an Eclipse View) a tree representation of the classes and the properties that have been defined inside OWL file.
+
+This tool is responsible for presentation of universAAL OWL file and facilitates the implementation of more or less static reoccurring patterns like URIs. The developer can drag a property or class from the Eclipse view and drop it inside Java editor. Thus, the URI that corresponds to the property or class will be dropped inside code area. 
+
+Initially, service/application developer should open the view. To achieve this, the developer has to click on "AAL Studio" menu and then to "Open AAL Studio Perspective" menu item. The procedure is depicted in the following figures: <BR>
+<br>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Codeassistant1_new.jpg]]
+<BR>
+<BR>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Codeassistant2_new.jpg]]
+<BR>
+<BR>
+Then, a new eclipse view will appear as in the following figure. The view contains a tree representation for each ontology inside repository. The developer can navigate inside the tree representation and discover the property or class of interest.
+<BR>
+<BR>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Codeassistant3.jpg]]
+<BR>
+<BR>
+Finally, service/application developer can drag a class/property and drop it inside Java editor. The URI will appear in the Java editor. 
+<BR>
+<BR>
+[[https://raw.githubusercontent.com/wiki/universAAL/tools/Codeassistant5.jpg]]
+
+== Installation guide ==
+
+=== Prerequisites and dependencies ===
+
+This plugin requires Eclipse Indigo 3.7 onwards with Eclipse Modeling Tools. The following are prerequisites for installing and running the tool.
+*The Jena-API.
+All 3rd party libs can be found in the lib folder.
+
+=== Tool installation procedure ===
+
+The installation of this plugin is performed through the "Install new Software" option of the "Help" menu of Eclipse IDE. The universAAL eclipse update site should then be inserted (http://depot.universaal.org/eclipse-update/) in order to select the Coding Assistant tool plugin. See [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details.
+
+== Developers and contact point ==
+{|
+! valign="top" | Developers
+| [http://forge.universaal.org/gf/user/dimokas/ Nikos Dimokas] (CERTH)
+[http://forge.universaal.org/gf/user/kalogir Kostas Kalogirou] (CERTH)
+|-
+! valign="top" | Contact point
+|Institute: [http://www.hit.certh.gr/ CERTH HIT]<br>
+Phone: +30 231 498432<br>
+Contact person: [http://forge.universaal.org/gf/user/dimokas/ Nikos Dimokas]
+|}
