@@ -6,9 +6,6 @@ A graphical wizard will guide the developer to fill in the required information 
 The XML descriptor contained in the ''.uapp'' file respects the standards and details defined [[AAL_Application|here]].
 <!-- In particular, the XML descriptor is validated against the XSD schema, available [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp/config/AAL-UAPP.xsd here].-->
 
-== How to install it ==
-The tool is available for installation in the AAL Studio, namely "AAL Studio Application Packager", category "AAL Studio Tools". You should select it and follow AAL Studio installation procedure to use it.
-
 == In Action ==
 The Application packager can generate a XML descriptor fully compliant to Karaf requirements, others containers are not fully supported now (i.e. resolution of dependencies and/or provisioning scheme could be not fully working).
 
@@ -97,15 +94,3 @@ Features not implemented
 * Add a project outside of Eclipse IDE by selecting it from filesystem - rejected, the project should be imported into the IDE
 * Add examples for fields to fill in - very low priority
 * Add new middleware versions - updateable on demand
-
-== Developers and contact point ==
-{|
-! valign="top" | Developers
-|[http://forge.universaal.org/gf/user/manlio/ Manlio Bacco] (CNR-ISTI)<br>
-[http://forge.universaal.org/gf/user/fedez1879/ Federico Volpini] (CNR-ISTI)
-|- valign="top"
-! valign="top" | Contact point
-|Contact person: [http://forge.universaal.org/gf/user/manlio/ Manlio Bacco]<br>
-Institute: [http://www.isti.cnr.it/index.php ISTI-CNR]<br>
-phone: +39 050 621 2958
-|}
