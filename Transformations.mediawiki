@@ -11,11 +11,9 @@ The tool should be installed by using the update-page from universAAL like shown
 For further help about how to create and edit UML-Modells we refer to the [http://www.papyrusuml.org/scripts/home/publigen/content/templates/show.asp?P=121&L=EN&ITEMID=23 documentation of Papyrus UML]. The important issues in how to create UML-Models that can be transformed to valid universAAL ontologies are shown in this chapter.
 
 == Usage of the Transformation Tools ==
-
 An ontology provides a description of the a special purpose or domain. In universAAL we use them to create expressive models of the system that allows a semantic inter-operable layer for the communication between the components of the platform. Since ontological concepts are not as common as using UML, we are currently support a transformation from UML to the Java representation of OWL like used in universAAL. In this chapter we are going to implement a minimalist approach to describe the domain of light-sources. During creation we will explain the features provided by the tool and how this effects the code produced for universAAL.
- 
-=== Usage of the UML to Java tool ===
 
+=== Usage of the UML to Java tool ===
 Now we are going to create a universAAL project that contains the ontology. Therefore a special wizard is available. Best you can start it over the main-menu using '''AAL Studio --> Create a new Ontology Project'''. You should see a wizard like in the following figure:
 
 [[NewOnt.png|center|border|frame|Create a project for the ontology by using the wizard]]
