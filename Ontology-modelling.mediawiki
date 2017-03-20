@@ -3,7 +3,7 @@ This AAL Studio tool is intended to be used by developers of services and platfo
 
 The Ontology Modelling Tool (OMT) provides a simple user interface that enables ontology developers to focus on the ontology concepts instead of the java representation of it.
 
-The use of this tool is not mandatory, but highly recommended. The alternative to using the tool (in combination with the [[Model Transformation Tool|Model Transformation Tool]]) is to manually code the ontologies as Java code. The [https://github.com/universAAL/platform/wiki Reference Documentation] describes the approach for manual coding of ontologies. Compared to the manual coding, this tool provides the following benefits:
+The use of this tool is not mandatory, but highly recommended. The alternative to using the tool (in combination with the [[Transformation-OWL-UML-Java|Model Transformation Tool]]) is to manually code the ontologies as Java code. The [https://github.com/universAAL/platform/wiki Reference Documentation] describes the approach for manual coding of ontologies. Compared to the manual coding, this tool provides the following benefits:
 *Simplify the process of creating ontologies for use on uaal mw
 *Lower learning threshold
 *Reduce effort required (time)
@@ -104,14 +104,6 @@ To boost the learning process we provide an example ontology model. The Meal ont
 The modelling process using the AAL Studio Ontology Modelling tool is shown in this video (password: universAAL):
 [http://vimeo.com/uaal/omt Ontology modelling screencast on Vimeo]
 
-== Installation guide ==
-
-=== Prerequisites and dependencies ===
-For the prerequisites, please look at the same section under [[Ontology Project Wizard#Prerequisites and dependencies|Ontology Project Wizard]].
-
-=== Tool installation procedure ===
-The tool can be installed from the universAAL Eclipse update site. See: [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]].
-
 == Known remaining limitations and problems ==
 * Only some of the upper ontologies are available for import - updates are planned
 * Popup error saying "An internal error..." sometimes appear due to bug in Papyrus,<br>but editor continues to work. Workaround: delete explanation notes from model.
@@ -129,7 +121,5 @@ The wizard will create a project with the necessary packages and files. The two 
 * <ontologyName>.di: the diagram view of the .uml file
 
 The video-tutorial below will guide you through the process of using the tool.
-
-<b>Note: the example names used in the examples below are inspired by the Lighting example or other examples. To avoid any conflicts with the existing ontologies and examples, please select your own unique identifiers for group id and/or artefact id when creating new ontologies and services.</b>
 
 [http://forge.universaal.org/mediawiki/images/player.swf?file=ontology_modelling_v2.flv" Video]
