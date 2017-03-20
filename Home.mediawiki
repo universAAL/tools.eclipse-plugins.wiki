@@ -21,7 +21,5 @@ Tools currently not available:
 * [[External Service Integrator|External Service Integrator]]
 
 == Other tool-related information ==
-* [[Overview of the universAAL toolchain|Architectural overview]]
-* [[Installation|Installation]]
 * [[Building AAL Studio|Building AAL Studio]] describes how to build the AAL Studio and its update site from source code
 * [[AAL Service Lifecycle|Service Lifecycle]] gives description of this cross-WP activity
