@@ -16,7 +16,7 @@ At the top you can select to middleware version that you are going to use in you
 
 Here you can see that some bundles are gray. These are needed to run universAAL and therefore can not be removed are changed. Beside of this the Additional Libraries box is more or less what you already know from the original Pax Runner Tool. You can sort the list either alphabetically or by level. The level-numbers should be determined automatically. The basic assumptions for all if this is that you need to have included all bundles that are needed during run-time in at least one Maven dependency (direct or indirect).
 
-=== Known remaining limitations and problems ==
+== Known remaining limitations and problems ==
 There are many cases to be covered like mixed versions of middleware bundles, indirect dependencies, the wrap-parameter for non-bundles and so on. We tried to cover as much as we found and had have resources, but there may be many new issues when starting applications we never thought about. To read existing configurations may be a problem and we suggest to first have a try creating a new one. Also using composites may lead to trouble even if we tried to include as good as possible (up to now). So if applications do not running with a manual effort in the Additional Libraries box, there is trouble in changing the middleware version or anything else please report us!
 
 == uAAL Pax Runner Tool video ==
