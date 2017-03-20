@@ -80,8 +80,5 @@ Support for a direct transformation from OWL Files into a valid Java representat
 '''How to use the Model Transformation:'''
 [http://forge.universaal.org/mediawiki/images/player.swf?file=model_transformation_v2.flv Video]
 <br>
-'''How to use the Service Modeling DSL:'''
-[http://forge.universaal.org/mediawiki/images/player.swf?file=service_modelling_dsl_v2.flv Video]
-<br>
 '''How to use the OWL2UML Transformation:'''
 [http://forge.universaal.org/mediawiki/images/player.swf?file=owl2uml_transformation_v2.flv Video]
