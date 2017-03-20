@@ -14,7 +14,7 @@ When a transformation have been selected from a menu, it will start working in t
 
 '''Please note that the transformation in general will overwrite (without warning) any classes that already exist in the output folders.''' Therefore, it is recommended that any errors are corrected in the source model (instead of the generated code or artefact) so that the corrections will be present in the code each time you run the generation. 
 
-=== UML ontology to Java transformation ===
+=== UML to Java ===
 Currently, the only transformation available is for generating Java code from an UML ontology ontology model. To perform this transformation, select the .uml file of the UML model in the Eclipse "Package Explorer", and select "Transform UML ontology to Java" from the AAL Studio menu.
 
 The default output location for Java files from this transformation is the src/main/java folder. Also, the pom.xml file of the project will be updated in the transformation.
@@ -29,6 +29,14 @@ In the .owl sub-package of the same package:
 
 For further description of the purpose and structure of the ontology classes, see the ontology documentation in the Developer Handbook.
 
+=== Java to OWL ===
+There is also a basic support to transform an existing Java ontology to an RDF/OWL file. Since the middleware itself already support the transformation from Java to Turtle serialized Strings this can be easily done. Therefore we need to load the ontology, using the Turtle-Serializer to get a valid String representing the ontology and transform this String to the RDF/OWL syntax by using the freely available OWL API ([http://owlapi.sourceforge.net/ owlapi.sourceforge.net]). Following to this idea the Model Transformation Tool is able to create a class containing a main-method that exactly doing all of this for you. All you need to do is to execute the main-method. For this there is also an entry in the AAL Suite Eclipse menu, but this is doing nothing more then to create and run a configuration to start the main-method of the created class (if there is someone).<br>
+If you are using the Ontology Project Wizard you need to make sure that the check-button like shown below is selected:
+
+[[Java2OWLsupport.png]]
+
+Then after performing a transformation from UML to Java there will be also a class available called like "<MyOntologyName>Creator.java" in the "creator" package of your ontology root. The needed OWL API library is already included in the project using a Maven-Dependency. So all you need to do is to execute the main of the <MyOntologyName>Creator.java and an according file will be created in the root of the project.
+
 === UML ontology validation ===
 The transformation tool also contains a validation feature which checks the UML ontology model for errors. The tool will reports on errors that will cause problems for the code generation provided by the UML ontology to Java transformation, such as:
 *Classes and properties without names
@@ -42,18 +50,11 @@ Also, it gives warning for issues that might be problems, such as:
 
 To run the validation, select "Validate UML ontology" from the AAL Studio menu.
 
-=== Java ontology to OWL transformation ===
-
-There is also a basic support to transform an existing Java ontology to an RDF/OWL file. Since the middleware itself already support the transformation from Java to Turtle serialized Strings this can be easily done. Therefore we need to load the ontology, using the Turtle-Serializer to get a valid String representing the ontology and transform this String to the RDF/OWL syntax by using the freely available OWL API ([http://owlapi.sourceforge.net/ owlapi.sourceforge.net]). Following to this idea the Model Transformation Tool is able to create a class containing a main-method that exactly doing all of this for you. All you need to do is to execute the main-method. For this there is also an entry in the AAL Suite Eclipse menu, but this is doing nothing more then to create and run a configuration to start the main-method of the created class (if there is someone).<br>
-If you are using the Ontology Project Wizard you need to make sure that the check-button like shown below is selected:<br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Java2OWLsupport.png]]<br>
-Then after performing a transformation from UML to Java there will be also a class available called like "<MyOntologyName>Creator.java" in the "creator" package of your ontology root. The needed OWL API library is already included in the project using a Maven-Dependency. So all you need to do is to execute the main of the <MyOntologyName>Creator.java and an according file will be created in the root of the project.
-
 ===Preferences===
 By default, the result of the transformation is saved into the currently selected project, with the Java files put in the path /src/main/java. This can be changed by selecting Window -> Preferences in Eclipse, and then expanding AAL Studio and selecting the relevant transformation from the list. On this page, the user can select whether they want to give an absolute path where the result of the transformation will be saved, for example C:/Transformations/, or if they want a relative path relative to the current project. For both cases, the relative sub-path for the Java files can be specified.
-The following figure shows the preferences dialog:<br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/UML2JavaPreferences.png]]
-<br>
+The following figure shows the preferences dialog:
+
+[[UML2JavaPreferences.png]]
 
 == Known remaining limitations and problems ==
 * POM files are not updated by transformation - not essential, as Ontology Wizard generates initial 
