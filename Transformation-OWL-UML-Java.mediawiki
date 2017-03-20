@@ -14,7 +14,7 @@ When a transformation have been selected from a menu, it will start working in t
 
 '''Please note that the transformation in general will overwrite (without warning) any classes that already exist in the output folders.''' Therefore, it is recommended that any errors are corrected in the source model (instead of the generated code or artefact) so that the corrections will be present in the code each time you run the generation. 
 
-=== UML to Java ===
+=== Transformation UML to Java ===
 Currently, the only transformation available is for generating Java code from an UML ontology ontology model. To perform this transformation, select the .uml file of the UML model in the Eclipse "Package Explorer", and select "Transform UML ontology to Java" from the AAL Studio menu.
 
 The default output location for Java files from this transformation is the src/main/java folder. Also, the pom.xml file of the project will be updated in the transformation.
@@ -29,7 +29,7 @@ In the .owl sub-package of the same package:
 
 For further description of the purpose and structure of the ontology classes, see the ontology documentation in the Developer Handbook.
 
-=== Java to OWL ===
+=== Transformation Java to OWL ===
 There is also a basic support to transform an existing Java ontology to an RDF/OWL file. Since the middleware itself already support the transformation from Java to Turtle serialized Strings this can be easily done. Therefore we need to load the ontology, using the Turtle-Serializer to get a valid String representing the ontology and transform this String to the RDF/OWL syntax by using the freely available OWL API ([http://owlapi.sourceforge.net/ owlapi.sourceforge.net]). Following to this idea the Model Transformation Tool is able to create a class containing a main-method that exactly doing all of this for you. All you need to do is to execute the main-method. For this there is also an entry in the AAL Suite Eclipse menu, but this is doing nothing more then to create and run a configuration to start the main-method of the created class (if there is someone).<br>
 If you are using the Ontology Project Wizard you need to make sure that the check-button like shown below is selected:
 
@@ -37,7 +37,7 @@ If you are using the Ontology Project Wizard you need to make sure that the chec
 
 Then after performing a transformation from UML to Java there will be also a class available called like "<MyOntologyName>Creator.java" in the "creator" package of your ontology root. The needed OWL API library is already included in the project using a Maven-Dependency. So all you need to do is to execute the main of the <MyOntologyName>Creator.java and an according file will be created in the root of the project.
 
-=== OWL to UML ===
+=== Transformation OWL to UML ===
 
 This AAL Studio tool is intended to simplify the usage of ontologies while developing uAAL services, applications and/or platform components. The tool offers the ability to transform any OWL ontology file in RDF/XML format into UML2 file (without the UML graphical representation part). The supported format and the expected output is compatible with Protege 3.x  that uses the Protege OWL-API (Stanford). The generated UML file describes clearly the existing associations between Classes – Subclasses while the object and data properties may contain the range of values (Enumerations). In addition, some extra universAAL information such as types of Classes, useful comments and versions, regarding the ontologies, are added to the generated UML file.  The main benefit of this transformation would be a better realization and representation of the ontologies structure -by the developers- while offering them options such as editing and/or extending them; according to one’s needs (requirements).
 
@@ -84,4 +84,5 @@ The following figure shows the preferences dialog:
 
 == Transformation Tool Video ==
 Model Transformation [http://forge.universaal.org/mediawiki/images/player.swf?file=model_transformation_v2.flv Video]
+
 OWL2UML Transformation [http://forge.universaal.org/mediawiki/images/player.swf?file=owl2uml_transformation_v2.flv Video]
