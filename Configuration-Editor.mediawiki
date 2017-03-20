@@ -1,14 +1,14 @@
 == Role of this tool ==
-The Configuration Editor (CE, former [[Configuration Extractor|Configuration Extractor]]) supports the developer by creating configuration information for the integration of new AAL service into the AAL space. The configuration Editor replaces the [[Configuration Extractor|Configuration Extractor]] with middleware 2.0 or newer. Therefore he is supported with concepts and software tools in order to create a configuration file. This XML-file will be delivered within every parts of a multi-part-application (MPA) if needed. During the installation the uCC (universAAL Control Center, Configuration and Personalization Tool) uses this information from the configuration definition registry and set properties to the configuration storage. The AAL service namely its different parts (MPA) access the configuration storage and read its values.
+The Configuration Editor (CE) supports the developer by creating configuration information for the integration of new AAL service into the AAL space. Therefore he is supported with concepts and software tools in order to create a configuration file. This XML-file will be delivered within every parts of a multi-part-application (MPA) if needed. During the installation the uCC (universAAL Control Center, Configuration and Personalization Tool) uses this information from the configuration definition registry and set properties to the configuration storage. The AAL service namely its different parts (MPA) access the configuration storage and read its values.
 <br>
-'''It is recommended to read the wikipage about the counterpart of the Configuration Editor: the uCC ([[UCC - configuration and personalization|universAAL Control Center]]). This will help to get an idea of the whole deployment live cycle'''
+'''It is recommended to read the wikipage about the counterpart of the Configuration Editor: the uCC ([https://github.com/universAAL/tools.runtime/wiki/uCC universAAL Control Center]). This will help to get an idea of the whole deployment live cycle'''
 <br>
 <br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Konfigurationsprozess.jpg]]
+[[Konfigurationsprozess.jpg]]
 <br>
 
 == Overview of functionality ==
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Ce_New_Config.png]]
+[[Ce_New_Config.png]]
 This tool is for AAL service developer and the following paragraph will give an overview about the functionality of it. As a AAL service developer you have to do mainly two things. 
 * First you have to create the configuration definition. Therefore you can define the configuration options for your service. Also, it is possible to validate the configuration entries done by the deployer later in the uCC. Furthermore, the usage of listeners is described. They allowed a direct reaction on every entry done by the deployer during the configuration in the uCC.  
 * And second you have to refer this configuration options within the source code of your use case.
@@ -52,7 +52,7 @@ After the generation of the XML file you will edit it, that it looks similar to 
 
 In the beginning of this generated XML file you see some general configuration information such as the author, bundle name, id and version. This segment is followed by one category in which the configuration options are describe. Of course more than one category is possible. Within the category there are the configuration options, a MapConfigurationItem and a SimpleConfigurationItem, both have an id, cardinality and description. The cardinality defines if the configuration option is required and if multi selection is allowed or not.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/CE_Main_View.png|800px]]
+[[CE_Main_View.png|800px]]
 
 Beside the XML view the Studio Tools provide a form based editor (see picture above). With this editor it is easier for the developer to fill in the needed configuration parameter.
 
@@ -123,7 +123,7 @@ configURL = FrameworkUtil.getBundle(this.getClass()).getResource("/config/exampl
 configReg.registerConfigurationDefinition(configURL);
 </pre>
 
-After you have done this the deployer is able to configure your AAL service with the [[uCC - configuration and personalization|uCC - Configuration and Personalization Tool]]. And you are able to access this configuration with an instance of the "ConfigurationPreferences" class.
+After you have done this the deployer is able to configure your AAL service with the uCC. And you are able to access this configuration with an instance of the "ConfigurationPreferences" class.
 
 <pre>
 /**
@@ -150,9 +150,6 @@ public String getFont() {
 }
 </pre>
 
-==Installation Guide==
-* The newest stable version is integrated in the Studio Tools. For more information please visit: [[AAL Studio overview and installation#Installation guide|AAL Studio installation guide]]
-
 <!--
 == Examples and Tutorials ==
 This training and examples enables the developer to write his own configuration for his AAL applications and try them out with the uCC. Step by step the developer can try to extend a simple AAL service.
@@ -170,15 +167,3 @@ Features not implemented
 * No human resources configuration - rejected not in focus of this tool. 
 * uCC uses the uAAL buses instead of OSGi services  - updateable on demand. 
 * More languages supported - updateable on demand. 
-
-== Developers and contact point ==
-{|
-! valign="top" | Developers
-| [http://forge.universaal.org/gf/user/tom/ Tom Zentek] (FZI)
-|-
-! valign="top" | Contact point
-|Institute: [http://www.fzi.de FZI Forschungszentrum Informatik an der Universität Karlsruhe]<br>
-Department: [http://www.fzi.de/wir-ueber-uns/organisation/forschungsbereiche/ipe/ IPE Information Process Engineering]<br>
-Phone: +49 721 9654-878<br>
-Contact person: [http://forge.universaal.org/gf/user/tom/ Tom Zentek]
-|}
