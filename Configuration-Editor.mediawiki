@@ -166,4 +166,8 @@ Features not implemented
 * No hardware configuration - rejected not in focus of this tool. 
 * No human resources configuration - rejected not in focus of this tool. 
 * uCC uses the uAAL buses instead of OSGi services  - updateable on demand. 
-* More languages supported - updateable on demand. 
+* More languages supported - updateable on demand.
+
+=== Video introduction for the Configuration Editor ===
+The video below show the usage of the Configuration Editor :
+[http://forge.universaal.org/mediawiki/images/player.swf?file=configuration_editor_v2.flv Video]
