@@ -11,8 +11,7 @@ Tools ready for use:
 * [[Project and Item Wizards|Project and Item Wizards]] 
 * [[Ontology Project Wizard|Ontology Project Wizard]]
 * [[Ontology modelling|Ontology Modelling Tool]]
-* [[Model Transformation Tool|Model Transformation Tool]]
-* [[OWL2UML Transformation Tool|OWL2UML Transformation Tool]]
+* [[Model Transformation Tool|Transformation OWL UML Java]]
 * [[Pax Runner|Pax Runner]]
 * [[Uaal pax runner|uAAL Pax Runner]]
 
