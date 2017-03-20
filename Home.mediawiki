@@ -22,8 +22,6 @@ Tools ready for use:
 * [[Uaal pax runner|uAAL Pax Runner]]
 
 Tools currently not available:
-* [[Service Modelling DSL Tool | Service Modelling DSL Tool]]
-* [[Service Modelling UML Tool|Service Modelling UML Tool]]
 * [[Configuration Editor|Configuration Editor]]
 * [[MPA packager|Application Packager]]
 * [[External Service Integrator|External Service Integrator]]
