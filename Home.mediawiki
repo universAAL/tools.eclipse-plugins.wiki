@@ -4,10 +4,6 @@ WARNING: The wiki pages are currently being updated. Please check back later
 
 The universAAL developer tools were developed to simplify and assist the developer in developing AAL services and components for the universAAL platform. These pages provide documentation for developers that will use the tools, and also information useful to the tool developers that create or update the tools. In addition this pages describe the universAAL configuration and personalization tools that will be used by end users and deployers to install, configure and personalize AAL applications.
 
-== [[Overview of the universAAL toolchain|Architectural overview]] ==
-
-== Server side tools ==
-* [[Eclipse Update Site|Eclipse Update Site]]
 
 == [[AAL Studio overview and installation|AAL Studio]] ==
 Tools ready for use:
@@ -17,7 +13,6 @@ Tools ready for use:
 * [[Ontology modelling|Ontology Modelling Tool]]
 * [[Model Transformation Tool|Model Transformation Tool]]
 * [[OWL2UML Transformation Tool|OWL2UML Transformation Tool]]
-* [[Service/application project build|Service/Application Project Build]]
 * [[Pax Runner|Pax Runner]]
 * [[Uaal pax runner|uAAL Pax Runner]]
 
@@ -27,6 +22,7 @@ Tools currently not available:
 * [[External Service Integrator|External Service Integrator]]
 
 == Other tool-related information ==
+* [[Overview of the universAAL toolchain|Architectural overview]]
 * [[Building AAL Studio|Building AAL Studio]] describes how to build the AAL Studio and its update site from source code
 * [[Tool icons|Tool icons]] is an overview of the icons used in the tools
-* [[Service Lifecycle|Service Lifecycle]] gives description of this cross-WP activity
+* [[AAL Service Lifecycle|Service Lifecycle]] gives description of this cross-WP activity
