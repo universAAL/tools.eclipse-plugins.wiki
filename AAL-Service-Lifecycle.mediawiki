@@ -1,10 +1,10 @@
 == Concept map ==
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/AAL_Service_Lifecycle.jpg|800px|AAL Service Lifecycle concept map]]
+[[AAL_Service_Lifecycle.jpg|800px|AAL Service Lifecycle concept map]]
 <br/>
 As published in D1.3-D Part II - Reference Model
 
 == Files and main process ==
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/SLC_Overview.png|800px|AAL Service Lifecycle overview]]
+[[SLC_Overview.png|800px|AAL Service Lifecycle overview]]
 
 
 === .uapp file ===
@@ -36,14 +36,9 @@ Fore more go to [[AAL Service|here]]
 ** Meta-data (name of application, developer..)
 ** XML Schema Description UALL-UAPP.xsd
 ** Ontology repository, for validation only
-
 * Tools
 ** uapp packager of AAL Studio 
 ** (manual creation of the xml descriptor and packaging the uapp file, out of scope here)
-
-* Responsible
-** Manlio (CNR)
-
 * Output
 ** uapp file published at ??? uStore Application Repository?
 
@@ -51,19 +46,13 @@ Fore more go to [[AAL Service|here]]
 
 * Input
 ** The uapp file
-
 * Tools
 ** uStore UI (human managed)
 ** AAL Studio (via APIs)
-
-* Responsible
-** Roni (IBM) for uStore part
-** Shanshan (SINTEF) for the API mode
-
 * Output
 ** registration in the uStore DB
 ** parsed descriptor
 ** the application made available inthe AppRepository for use by Service Providers
 
-3.
-...
+3. Download and install
+Use universAAL Control Center (uCC)
