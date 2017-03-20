@@ -45,16 +45,6 @@ The field '''"Class name"''' gives name to the class that will be created, while
 
 In all pages, clicking the '''"?"''' button at the bottom-left corner will open a help panel with a link to this page.
 
-== Installation guide ==
-
-=== Prerequisites and dependencies ===
-No dependencies on other universAAL plugins. However it has dependencies on Maven plugin for Eclipse, which is properly notified, requested and installed during installation procedure (if its update site is already entered in Eclipse, otherwise select it from prerequisites in uAAL update site). However if it is the plug-in ''source code'' what is being imported into Eclipse Plug-in Development, instead of the working plug-in itself, the Maven plug-in will have to be manually installed to make it available for the code to compile.
-
-=== Tool installation procedure ===
-To install the tool, install it as usual with the "Install new software..." menu for plugins of Eclipse, from the uAAL update site (see: [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details). Only required extra installation is Maven plugin, as stated above, which is automatic, or can be downloaded from the "prerrequisites" or its update site: http://download.eclipse.org/technology/m2e/releases.
-
-To import and compile the source code, the Maven plugin must be downloaded manually. To do so, go to "Install new software..." and introduce the Maven download site: http://download.eclipse.org/technology/m2e/releases. Then select to download the Maven Integration for Eclipse. You can also download it from the "prerrequisites" of uAAL update site.
-
 == Known remaining limitations and problems ==
 * Some template content is not as complete as it could be, but it is operational.
 * The managing of Eclipse works (creating project or item) is not performance-perfect but it works.
