@@ -13,7 +13,7 @@ for the maven-bundle-plugin).
 === Build your application ===
 Our tools will make live easy for you and allows to simply create the needed bundle and install it into the local Maven repository. Therefore simply call Build universAAL Service to build the currently selected project. If everything is fine you will get an pop-up message that show you the success and in the console you should see something like the following:
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Maven Build Sucess.png|400px|border|frame|center|Maven build succeeds]]
+[[Maven Build Sucess.png|400px|border|frame|center|Maven build succeeds]]
 
 === Run your application ===
 Now we are ready to start example. To start universAAL means to start an instance of the Felix-
@@ -25,7 +25,7 @@ to create a runtime-configuration for the Pax-Runner Plug-In and execute it. In 
 run-configuration for universAAL" you can see a screenshot of the valid configuration for the lighting
 example.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/A valid run-configuration for universAAL.png|400px|border|frame|center|A valid run-configuration for universAAL]]
+[[A valid run-configuration for universAAL.png|400px|border|frame|center|A valid run-configuration for universAAL]]
 
 Here our projects are highlighted with the two red squares. Currently not both projects will be added
 to the configuration automatically. But you can do the procedure for the server and add the client
