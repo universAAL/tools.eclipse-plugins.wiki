@@ -21,17 +21,9 @@ This tool has been developed and tested using Eclipse 3.7
 === Tool installation procedure ===
 To install the tool, install it as usual with the "Install new software..." menu for plugins of Eclipse, from the uAAL update site (see: [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details).
 
-== Developers and contact point ==
-{|
-! valign="top" | Original open source project
-|[https://github.com/ops4j OPS4J at GIT]
-|-
-! valign="top" | Developers (in universAAL)
-|[http://forge.universaal.org/gf/user/kgiannou/ Konstantinos Giannoutakis] (CERTH)<br>
-[http://forge.universaal.org/gf/user/carsten/ Carsten Stockl&ouml;w] (Fraunhofer IGD)
-|-
-! valign="top" | Contact point (in universAAL)
-|Institute: [http://www.iti.gr/ CERTH-ITI]<br>
-Phone: +30 2311 257728<br>
-Contact person: [http://forge.universaal.org/gf/user/kgiannou/ Konstantinos Giannoutakis]
-|}
+== Pax Runner Tool video ==
+The Pax Runner plugin extension is used for running and debugging uAAL applications that have been developed within Eclipse with AAL Studio. It extends the original Pax Runner plugin, in order to provide a more user friendly interface, a better support for the latest version of Eclipse and OSGi runtimes.
+
+The video-tutorial below will guide you through the process of using the tool.
+
+[http://forge.universaal.org/mediawiki/images/player.swf?file=pax_runner_v2.flv Video]
