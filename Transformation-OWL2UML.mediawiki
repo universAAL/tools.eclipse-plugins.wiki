@@ -7,7 +7,7 @@ This AAL Studio tool is intended to simplify the usage of ontologies while devel
 The OWL2UML Transformation Tool transforms any OWL file using the Jena-API for parsing, into UML file format. To perform this transformation, select any OWL file in the workspace (most likely a file of a project that contains OWL models) in the Eclipse "Package Explorer", right-click on it and select the "Transform2UML" option (NOTICE: Right-click only on OWL files to make this option visible) from the pop-up menu.
 
 <br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Transform_option.png]]
+[[Transform_option.png]]
 <br>
 
 
@@ -15,33 +15,22 @@ The default output location of the generated UML files of this transformation is
 Additionally, the user is required to define  specific universAAL properties and some extra information , such as Class types, helpful comments and ontology versions to be added to the output file by completing an XML file which follows a predefined schema. NOTICE: The XML file should be contained under the same folder and use the same name with the OWL file that will be transformed in order be recognized by the parser of the tool.
 
 <br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Xml_file.png]]
+[[Xml_file.png]]
 <br>
 
 Before the transformation takes place, an XML validator checks the provided XML file against the defined XSD Schema and proceeds to the transformation, including the additional information of the XML file. The XSD Schema can be found [https://github.com/universAAL/tools/blob/master/transformations/org.universaal.tools.owl2uml/profiles/OWL2UML.xsd here].
 Additionally, samples of OWL and XML files for tests and/or understanding the structure of the files as well as how this tool actually works, are available [https://github.com/universAAL/tools/tree/master/transformations/org.universaal.tools.owl2uml/samples here].
 
 <br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Xsd.png]]
+[[Xsd.png]]
 <br>
 
 
 The generated UML file can be opened (or edited) by the Eclipse in order all the necessary Classes, Associations, Properties, Enumerations etc. as well as all the universAAL ontology properties to be visible. Moreover, a more detailed view of the UML defined properties is visible by clicking on any property in the UML file and selecting the "Properties" View.     
 
 <br>
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/UML_representation.png]]
+[[UML_representation.png]]
 <br>
-
-
-=== Prerequisites and dependencies ===
-
-This plugin requires Eclipse Helios 3.6 onwards with Eclipse Modeling Tools. The following are prerequisites for installing and running the tool.
-*The Jena-API.
-*Eclipse Modeling Framework libraries (EMF).<br> 
-All 3rd party libraries can be found under the [https://github.com/universAAL/tools/tree/master/transformations/org.universaal.tools.owl2uml/lib lib/] folder. Parts of the tool are based on the [http://owl2xmi.sourceforge.net/ OWL2XMI] open source project.<br> The XML Schema and the UML Model can be found under the [https://github.com/universAAL/tools/tree/master/transformations/org.universaal.tools.owl2uml/profiles profiles/] folder.
-
-=== Tool installation procedure ===
-The tool can be installed from the Eclipse update site at the Developer Depot. See:  [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details.
 
 == Known remaining limitations and problems ==
 Features not implemented
