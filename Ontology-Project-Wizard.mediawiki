@@ -34,14 +34,13 @@ The tool can be installed from the universAAL Eclipse update site. See: [[AAL St
 == Known remaining limitations and problems ==
 Some values from the dialog are only used to generate POM, and are not not stored in the UML model. 
 
-== Developers and contact point ==
-{|
-! valign="top" | Developers
-| [http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav] (SINTEF)
-|-
-! valign="top" | Contact point
-|Institute: [http://www.sintef.no/home/Information-and-Communication-Technology-ICT/ SINTEF ICT]<br>
-Department: [http://www.sintef.no/home/Information-and-Communication-Technology-ICT/Software-Engineering-Safety-and-Security/ Software Engineering, Safety and Security]<br>
-Phone: +47 73 593000<br>
-Contact person: [http://forge.universaal.org/gf/user/erlendstav/ Erlend Stav]
-|}
+== Ontology Project Wizard video ==
+The Ontology Project Wizard focuses on developing an ontology, by setting up a valid Eclipse project containing a UML model with the correct structure and template content typically used for ontologies in universAAL.
+
+You can provide the name and package / name-space information for the ontology, and uses these values to set up both the initial content of the UML model and the Maven project file.
+
+The video-tutorial below will guide you through the process of using the tool.
+
+<b>Note: the example names used in the examples below are inspired by the Lighting example or other examples. To avoid any conflicts with the existing ontologies and examples, please select your own unique identifiers for group id and/or artefact id when creating new ontologies and services.</b>
+
+[http://forge.universaal.org/mediawiki/images/player.swf?file=ontology_project_wizard_v2.flv Video]
