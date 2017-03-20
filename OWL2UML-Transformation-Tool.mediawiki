@@ -47,14 +47,9 @@ The tool can be installed from the Eclipse update site at the Developer Depot. S
 Features not implemented
 * Wizard/form for creating XML file metadata - low return on effort
 
-== Developers and contact point ==
-{|
-! valign="top" | Developers
-| [http://forge.universaal.org/gf/user/joemoul/ Ioannis Moulos] (CERTH)
-Vassilis Kilintzis (CERTH)
-|-
-! valign="top" | Contact point
-|Institute: [http://www.certh.gr/ CERTH]<br>
-Phone: +30 2311 257610<br>
-Contact person: [http://forge.universaal.org/gf/user/joemoul/ Ioannis Moulos]
-|}
+== OWL2UML Transformation Tool video ==
+This AAL Studio tool is intended to simplify the usage of ontologies while developing uAAL services, applications and/or platform components. The tool offers the ability to transform any OWL ontology file in RDF/XML format into UML2 file (without the UML graphical representation part).
+
+The video-tutorial below will guide you through the process of using the tool.
+
+[http://forge.universaal.org/mediawiki/images/player.swf?file=owl2uml_transformation_v2.flv Video]
