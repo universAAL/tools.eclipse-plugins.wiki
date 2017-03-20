@@ -23,7 +23,7 @@ Tools currently not available:
 
 == Other tool-related information ==
 * [[Overview of the universAAL toolchain|Architectural overview]]
-* [[Installation|Instructions on installation]]
+* [[Installation|Installation]]
 * [[Building AAL Studio|Building AAL Studio]] describes how to build the AAL Studio and its update site from source code
 * [[Tool icons|Tool icons]] is an overview of the icons used in the tools
 * [[AAL Service Lifecycle|Service Lifecycle]] gives description of this cross-WP activity
