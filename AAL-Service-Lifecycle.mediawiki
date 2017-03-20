@@ -55,4 +55,5 @@ Fore more go to [[AAL Service|here]]
 ** the application made available inthe AppRepository for use by Service Providers
 
 3. Download and install
+
 Use universAAL Control Center (uCC)
