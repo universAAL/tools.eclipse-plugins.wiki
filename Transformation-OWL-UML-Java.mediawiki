@@ -42,20 +42,6 @@ Also, it gives warning for issues that might be problems, such as:
 
 To run the validation, select "Validate UML ontology" from the AAL Studio menu.
 
-=== Service model DSL and UML to Java transformation ===
-
-This transformation uses a service model DSL as input, and generates Java code based on the Annotation-based API (AAPI) for the service profile. The transformation is started by selecting "Transform service model to Java" from the AAL Studio menu. 
-
-The transformation outputs:
-* The annotated Java interface for the service, based on [https://github.com/universAAL/platform/wiki/RD-Core-AAPI AAPI Level 1].
-* An OSGi Activator class
-
-=== Service model UML to Java transformation ===
-
-This transformation uses a UML-based service model as input, and performs the same operation as for the DSL to Java variant.
-
-The transformation is started by selecting "Transform UML service model to Java" from the AAL Studio menu.
-
 === Java ontology to OWL transformation ===
 
 There is also a basic support to transform an existing Java ontology to an RDF/OWL file. Since the middleware itself already support the transformation from Java to Turtle serialized Strings this can be easily done. Therefore we need to load the ontology, using the Turtle-Serializer to get a valid String representing the ontology and transform this String to the RDF/OWL syntax by using the freely available OWL API ([http://owlapi.sourceforge.net/ owlapi.sourceforge.net]). Following to this idea the Model Transformation Tool is able to create a class containing a main-method that exactly doing all of this for you. All you need to do is to execute the main-method. For this there is also an entry in the AAL Suite Eclipse menu, but this is doing nothing more then to create and run a configuration to start the main-method of the created class (if there is someone).<br>
@@ -69,20 +55,8 @@ The following figure shows the preferences dialog:<br>
 [[https://raw.githubusercontent.com/wiki/universAAL/tools/UML2JavaPreferences.png]]
 <br>
 
-== Installation guide ==
-
-=== Prerequisites and dependencies ===
-The model transformation tool is an AAL Studio plug-in for Eclipse. Eclipse version 3.7 is recommended.
-The [http://www.eclipse.org/gmt/mofscript/ MOFScript] plugin for Eclipse is also required. This is installed automatically from the [http://depot.universaal.org/eclipse-update/ Developer Depot update site] when the transformation tool is installed. MOFscript is used by the the transformation tool to perform the actual transformations, e.g. from UML ontology models to Java code.
-
-=== Tool installation procedure ===
-The tool can be installed from the [http://depot.universaal.org/eclipse-update/ Eclipse update site at the Developer Depot]. See: [[AAL Studio overview and installation#Tool installation procedure|AAL Studio overview and installation]] for details.
-
 == Known remaining limitations and problems ==
 * POM files are not updated by transformation - not essential, as Ontology Wizard generates initial 
-Features not implemented
-* Generation of full service models (not using AAPI) - benefit vs. effort too low
-* Generation of partial service implementations - too significant effort required and uncertain benefit
 
 == Model Transformation Tool video ==
 The Model Transformation tool generates implementation resources (such as Java source code) from models created in UML or EMF, and gives a good integration with the Eclipse development work.
