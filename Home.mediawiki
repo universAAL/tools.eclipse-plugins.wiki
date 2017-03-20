@@ -36,7 +36,6 @@ Tools ready for use:
 * [[Configuration Editor|Configuration Editor]]
 * [[Pax Runner|Pax Runner]]
 * [[Uaal pax runner|uAAL Pax Runner]]
-* [[Log Monitor|Log Monitor]]
 * [[Conformance tool|Conformance Tool]]
 * [[MPA packager|Application Packager]]
 * [[uStore Publishing Client|uStore Publishing Client]]
