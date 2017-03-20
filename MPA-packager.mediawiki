@@ -66,25 +66,25 @@ In this page you can detail about specific protocols for obtaining assistance on
 In this page you can choose a deployment unit between a specific OS selection, a platform or a container. If you select ''ANDROID'' as container, you must fill the the Android part description.
 At this time, only Karaf container if fully supported, please be careful if other options are selected. The extraction of required information from the current part may take some time, please be patient after pressing ''Next'' button.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/9-DUs.jpg]]
+[[9-DUs.jpg]]
 
 ===== Execution unit(s) of the single part =====
 
 In this page you should select the required configuration files needed by the application to install / work as expected, as well as the start level of the deployment unit, as in the previous wizard page.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/10-EUs.jpg]]
+[[10-EUs.jpg]]
 
 ===== Capabilities of the single part =====
 
 As for the whole application, also a single part may have specific capabilities to work properly, please fill in here the required information.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/11-PCs.jpg]]
+[[11-PCs.jpg]]
 
 ===== Requirements of the single part =====
 
 As for the whole application, also a single part may have specific requirements to work properly, please fill in here the required information.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/12-PRs.jpg]]
+[[12-PRs.jpg]]
 
 
 == Known remaining limitations and problems ==
@@ -94,3 +94,7 @@ Features not implemented
 * Add a project outside of Eclipse IDE by selecting it from filesystem - rejected, the project should be imported into the IDE
 * Add examples for fields to fill in - very low priority
 * Add new middleware versions - updateable on demand
+
+=== Video introduction to the usage of the tool ===
+An overview about the usage of the application packager tool is given in the video below:
+[http://forge.universaal.org/mediawiki/images/player.swf?file=application_packager_v2.flv Video]
