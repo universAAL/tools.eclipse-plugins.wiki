@@ -50,8 +50,8 @@ Additionally, the user is required to define  specific universAAL properties and
 
 [[Xml_file.png]]
 
-Before the transformation takes place, an XML validator checks the provided XML file against the defined XSD Schema and proceeds to the transformation, including the additional information of the XML file. The XSD Schema can be found [https://github.com/universAAL/tools/blob/master/transformations/org.universaal.tools.owl2uml/profiles/OWL2UML.xsd here].
-Additionally, samples of OWL and XML files for tests and/or understanding the structure of the files as well as how this tool actually works, are available [https://github.com/universAAL/tools/tree/master/transformations/org.universaal.tools.owl2uml/samples here].
+Before the transformation takes place, an XML validator checks the provided XML file against the defined XSD Schema and proceeds to the transformation, including the additional information of the XML file. The XSD Schema can be found [https://github.com/universAAL/tools.eclipse-plugins/tree/master/transformation/transformation.owl2uml.core/profiles/OWL2UML.xsd here].
+Additionally, samples of OWL and XML files for tests and/or understanding the structure of the files as well as how this tool actually works, are available [https://github.com/universAAL/tools.eclipse-plugins/tree/master/transformation/transformation.owl2uml.core/samples here].
 
 [[Xsd.png]]
 

@@ -16,8 +16,8 @@ On the other hand, the New Project Wizard would generate a blank new universAAL 
 
 This New Project Wizard does always the same: creating a new project in the workspace, based on a very simple set of configurable parameters (Maven information and initial files).
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/WizardImg1.jpg]]
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/WizardImg2.jpg]]
+[[WizardImg1.jpg]]
+[[WizardImg2.jpg]]
 
 All the fields in the '''first page''' correspond to their equivalent tags of Maven POM, as they are required for a Maven project to be built (Name and Description are optional).
 
@@ -35,7 +35,7 @@ The '''checkboxes''' below allow to generate one of those uAAL wrapper classes w
 
 Once a project is created, the New Item Wizard creates specific items on existing projects and therefore their commands could also be placed in specific contextual menus. Currently it can be accessed either from AAL Studio commands, the File/New menu, or by right clicking a project/folder and selecting "New..." The Items that can be generated in the current version are the same template files that can be generated when creating a new project.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/WizardImg3.jpg]]
+[[WizardImg3.jpg]]
 
 '''"Source folder"''' and '''"Package"''' fields specify where exactly the item will be created. They can be browsed from the workspace with the corresponding '''buttons'''. If a a project and package were selected prior to starting the wizard (or accessed by right-clicking them and choosing "New..."), these will be the pre-set values.
 

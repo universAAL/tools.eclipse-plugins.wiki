@@ -64,16 +64,16 @@ This section describes the basic steps of creating or refining an ontology. Foll
 
 
 *Start AAL Studio and create a new Ontology modelling project 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Ontology_project_structure.png]]
+[[Ontology_project_structure.png]]
 
 *Ensure that you're in the Papyrus perspective. Double-click the diagram/model and verify that the diagram is loaded properly. The wizard creates a template ontology with a set of classes that you can rename or replace. A simple ontology is shown below
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Flying_ontology.png]]
+[[Flying_ontology.png]]
 
 *To add more concepts and properties, chose elements from the palette.
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Palette.png]]
+[[Palette.png]]
 
 *To create the java code for your ontology, select the UML file in the package explorer (you may have to switch to the Java perspective), right-click, select AAL Studio and "Transform UML Ontology to Java" This will create a set of java files in the src packages and update the project's POM file. Example of the java code for the example ontology is shown below.
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/Flying_code.png]]
+[[Flying_code.png]]
 
 === Importing and using elements from existing ontologies ===
 When modelling ontologies, you will usually reuse elements from existing ontologies, either by generalizing from them (using them as super-classes) or by referring to them in object properties and associations.
