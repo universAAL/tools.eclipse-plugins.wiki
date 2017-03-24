@@ -44,10 +44,10 @@ The Eclipse Update Site for universAAL packages the AAL Studio tools for easy do
 
 To install the universAAL tools, add the address of the update site to the list of update sites in Eclipse. This can be done by first selecting "Install New Software..." under the "Help" menu. In the dialog box that appears, select "Add..." at the top right, and fill in the dialog box that appears.
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/addRepository.PNG]]
+[[addRepository.PNG]]
 
 As shown in the figure below, the update site organizes the available tools in two categories.
 * AAL Studio prerequisites: 3rd party tools that are required in order to run the AAL Studio tools
 * AAL Studio tools: the main tools of the AAL Studio developed in universAAL
 
-[[https://raw.githubusercontent.com/wiki/universAAL/tools/InstallFromUpdateSite.png]]
+[[InstallFromUpdateSite.png]]
