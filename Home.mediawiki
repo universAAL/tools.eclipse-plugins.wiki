@@ -3,6 +3,7 @@ The universAAL developer tools were developed to simplify and assist the develop
 == [[AAL Studio overview and installation|AAL Studio]] ==
 Tools ready for use:
 * [[AAL Studio overview and installation]]
+* [[Development Environment Setup]]
 * [[Project and Item Wizards|Project and Item Wizards]] 
 * [[Ontology Project Wizard|Ontology Project Wizard]]
 * [[Ontology modelling|Ontology Modelling Tool]]
