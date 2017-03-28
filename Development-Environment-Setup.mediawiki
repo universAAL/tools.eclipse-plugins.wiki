@@ -1,0 +1,19 @@
+== Role and benefits of this tool ==
+This tool aims at simplifying the setup of the development environment. It is shown automatically for every new Eclipse workspace and takes care of:
+* settings for maven
+* downloading source code
+* importing source code into Eclipse
+
+== Overview of functionality ==
+
+
+
+[[DevEnvSetup.png]]
+
+
+
+[[DevEnvSetup-dir-withAgg.png]]
+[[DevEnvSetup-dir-withoutAgg.png]]
+
+Result of downloading source repositories with (left) and without (right) using the platform aggregator project.
+
