@@ -63,5 +63,38 @@ The last option lets you decide wether to use the platform aggregator directory 
 [[DevEnvSetup-dir-withAgg.png]]
 [[DevEnvSetup-dir-withoutAgg.png]]
 
+== Known remaining limitations and problems ==
+=== Dialog "Configure Working Sets" ===
+During the import of the source code into Eclipse, the following dialog appears:
 
+[[DevEnvSetup_Configure_Working_Sets.png]]
 
+Just click "OK".
+
+=== Errors in Package Explorer ===
+When the sources are imported, there are some projects showing errors, as shown in the following image for the project "mw.broker.api.core".
+
+[[DevEnvSetup_PackageExplorer_Error.png]]
+
+Unfortunately, this is a general problem in Eclipse, that especially appears when multiple projects are imported at once. This can be fixed by a mixture of
+* Refresh (F5)
+* Right-click on the project and select "Maven -> Update Project..."
+Until the errors are all gone. Please note, that for the latest revision (the master branch), there might even be real errors. In the rare case when this happens, the errors are typically fixed very soon and you can pull the fix from the git repository.
+
+Most of the projects depend on other projects. When a project is refreshed/updated and the errors disappear, then all the projects that depend on it might be automatically rebuild (and this may also make their errors disappear). To speed up this process, it is recommended (but not required) that you refresh the projects in a certain order:
+* universAAL Maven
+* universAAL Integration Tests
+* universAAL Middleware Config
+* universAAL Middleware Core
+* universAAL Middleware OSGi
+* universAAL Ontology
+* universAAL Utility Libraries
+* universAAL Context
+* universAAL LDDI Common Components
+* universAAL LDDI *
+* universAAL Security
+* universAAL Remote Interoperability
+* universAAL Service
+* universAAL User Interaction
+* universAAL Samples
+* universAAL Runtime Tools
