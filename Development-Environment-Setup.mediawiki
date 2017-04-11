@@ -81,7 +81,7 @@ Unfortunately, this is a general problem in Eclipse, that especially appears whe
 * Right-click on the project and select "Maven -> Update Project..."
 Until the errors are all gone. Please note, that for the latest revision (the master branch), there might even be real errors. In the rare case when this happens, the errors are typically fixed very soon and you can pull the fix from the git repository.
 
-Most of the projects depend on other projects. When a project is refreshed/updated and the errors disappear, then all the projects that depend on it might be automatically rebuild (and this may also make their errors disappear). To speed up this process, it is recommended (but not required) that you refresh the projects in a certain order:
+Most of the projects depend on other projects. When a project is refreshed/updated and the errors disappear, then all the projects that depend on it might be automatically rebuild (and this may also make their errors disappear). If this does not happen, the depending projects also need to be refreshed/updated. To speed up this process, it is recommended (but not required) that you refresh the projects in a certain order:
 * universAAL Maven
 * universAAL Integration Tests
 * universAAL Middleware Config
@@ -98,3 +98,27 @@ Most of the projects depend on other projects. When a project is refreshed/updat
 * universAAL User Interaction
 * universAAL Samples
 * universAAL Runtime Tools
+
+=== Plugin execution not covered by lifecycle configuration ===
+The maven plugins may still show some errors, especially the following:
+
+<pre>
+Plugin execution not covered by lifecycle configuration: org.apache.maven.plugins:maven-plugin-plugin:2.5.1:descriptor (execution: default-descriptor, phase: process-classes)
+Plugin execution not covered by lifecycle configuration: org.apache.maven.plugins:maven-plugin-plugin:2.5.1:helpmojo (execution: generated-helpmojo, phase: generate-sources)
+Plugin execution not covered by lifecycle configuration: org.apache.maven.plugins:maven-plugin-plugin:2.6:descriptor (execution: default-descriptor, phase: process-classes)
+Plugin execution not covered by lifecycle configuration: org.apache.maven.plugins:maven-plugin-plugin:3.2:descriptor (execution: default-descriptor, phase: process-classes)
+</pre>
+
+Open the "Problems" view, select all projects with this error, right-click, and select "Quick Fix":
+
+[[DevEnvSetup_PluginExecutionNotCoveredByLifecycleConfiguration_1.png]]
+
+A new dialog is shown. Select the propsed fix "Discover new m2e connectors" and click "Finish".
+
+[[DevEnvSetup_PluginExecutionNotCoveredByLifecycleConfiguration_2.png]]
+
+Eclipse will now show a list of connectors to fix this problem. Follow the instructions and restart Eclipse, when prompted.
+
+[[DevEnvSetup_PluginExecutionNotCoveredByLifecycleConfiguration_3.png]]
+[[DevEnvSetup_PluginExecutionNotCoveredByLifecycleConfiguration_4.png]]
+
