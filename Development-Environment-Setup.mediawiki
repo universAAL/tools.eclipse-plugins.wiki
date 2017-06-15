@@ -52,6 +52,8 @@ The first option will adapt the maven settings file, that is usually located at 
 	</profiles>
 </pre>
 
+If you want to do this step manually, you can find an example file to see how to do it (or copy it directly) in [https://github.com/universAAL/maven/tree/master/maven-repo-settings/settings.xml].
+
 The second option will download the universAAL source code and import it into Eclipse, creating appropriate working sets. The default directory is the current Eclipse workspace.
 
 Note: If you select a folder different from the current Eclipse workspace and you intend to use the PaxRunner Distribution then you must manually copy (or move) the folder ''rundir'' into your workspace.
