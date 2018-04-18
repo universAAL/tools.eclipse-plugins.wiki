@@ -46,7 +46,7 @@ The Eclipse Update Site for universAAL packages the universAAL Studio tools for 
 |-
 | [http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/neon3 Eclipse 4.6 (Neon) SR3]
 | [http://depot.universaal.org/eclipse-update/4.6 http://depot.universaal.org/eclipse-update/4.6]
-| ''current version''
+| '''current version'''
 |-
 | [http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/indigosr2 Eclipse 3.7 (Indigo) SR2]
 | [http://depot.universaal.org/eclipse-update/3.7 http://depot.universaal.org/eclipse-update/3.7]
