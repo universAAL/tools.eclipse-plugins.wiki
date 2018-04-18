@@ -1,6 +1,6 @@
 The universAAL developer tools were developed to simplify and assist the developer in developing services and components for the universAAL platform. These pages provide documentation for developers that will use the tools, and also information useful to the tool developers that create or update the tools. In addition this pages describe the universAAL configuration and personalization tools that will be used by end users and deployers to install, configure and personalize applications.
 
-== AAL Studio overview and installation ==
+== universAAL Studio ==
 Tools ready for use:
 * [[universAAL Studio overview and installation]]
 * [[Development Environment Setup]]
