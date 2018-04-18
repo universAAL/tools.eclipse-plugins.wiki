@@ -18,4 +18,4 @@ Tools currently not available:
 
 == Other tool-related information ==
 * [[AAL Service Lifecycle|Service Lifecycle]] gives description of this cross-WP activity
-* [[Building AAL Studio|Building AAL Studio]] describes how to build the AAL Studio and its update site from source code
+* [[Building AAL Studio|Building universAAL Studio]] describes how to build the universAAL Studio and its update site from source code
