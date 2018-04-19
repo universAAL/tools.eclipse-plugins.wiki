@@ -18,10 +18,3 @@ Here you can see that some bundles are gray. These are needed to run universAAL 
 
 == Known remaining limitations and problems ==
 There are many cases to be covered like mixed versions of middleware bundles, indirect dependencies, the wrap-parameter for non-bundles and so on. We tried to cover as much as we found and had have resources, but there may be many new issues when starting applications we never thought about. To read existing configurations may be a problem and we suggest to first have a try creating a new one. Also using composites may lead to trouble even if we tried to include as good as possible (up to now). So if applications do not running with a manual effort in the Additional Libraries box, there is trouble in changing the middleware version or anything else please report us!
-
-== uAAL Pax Runner Tool video ==
-The tool uses the Pax Runner specifications and runtime to start an OSGi application and it is dedicated to the special needs of universAAL.
-
-The video-tutorial below will guide you through the process of using the tool.
-
-[http://forge.universaal.org/mediawiki/images/player.swf?file=uaal_pax_runner_v2.flv Video]
