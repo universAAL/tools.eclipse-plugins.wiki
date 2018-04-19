@@ -2,7 +2,7 @@
 
 This section describes the file structure and the formal descriptor of an AAL Application (uapp file).
 
-The SVN folder [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp] contains the XML Schema descriptor (/config/UAAL-UAPP.xsd) and the presentation of the HWO (Help weh outdoor) components.
+<!--The SVN folder [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp] contains the XML Schema descriptor (/config/UAAL-UAPP.xsd) and the presentation of the HWO (Help weh outdoor) components.-->
 
 The following section of this Wiki page are attempt to provide more extended description of the uapp file structure and descriptor. However it is possible that they do not reflect the last status of the XML Schema descriptor.
 
@@ -24,7 +24,7 @@ The ''<app_name>.uapp'' file is a zip-format package containing the following fo
 The descriptor is xml-based file providing information about the application and its parts.
 Complex structures are given at the end of the section
 
-The working copy of the XML Schema Descriptor is located [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp/config/AAL-UAPP.xsd here].
+<!--The working copy of the XML Schema Descriptor is located [http://forge.universaal.org/svn/new_services/sandboxes/hwo_uapp/config/AAL-UAPP.xsd here].-->
 
 The descriptor should contain:
 
