@@ -15,7 +15,7 @@ The universAAL Studio support for ontology modelling enable you to create or ext
 
 The current version of this tool has been successfully tested with small example ontologies. More complex ontologies including multiple root packages and multiple levels of packages are supported in the current version, but it is recommended to keep the ontologies at a reasonable size as the tool has not yet been thoroughly tested with complex ontologies.
 
-The UML profiles for OWL and RDF included with the tool are based the Ontology Definition Metamodel ([http://www.omg.org/spec/ODM/1.0/| OMD]) from OMG, and have been adapted from the implementation of http://code.google.com/p/twouse/ . 
+The UML profiles for OWL and RDF included with the tool are based the Ontology Definition Metamodel ([https://www.omg.org/spec/ODM/About-ODM/| OMD]) from OMG, and have been adapted from the implementation of http://code.google.com/p/twouse/ . 
 
 The process of creating a new ontology for use in universAAL follows three basic steps:
 #Create an ontology project using a wizard (see [[Ontology Project Wizard]] for details about the wizard)
