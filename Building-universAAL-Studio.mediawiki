@@ -48,11 +48,11 @@ The table below gives an overview of tools that have explicit dependencies to ve
 |-
 !Tool !! Change needed
 |-
-| Project and Item Wizard || This tool lets the user select the middleware version to create a project for. The list of available versions must be updated, and if the setup for a middleware version has changed, template files must be updated. See also the description of the tool in section 5.3.2  of [http://www.universaal.org/images/stories/deliverables/D3.1-D.pdf universAAL D3.1] Part II.
+| Project and Item Wizard || This tool lets the user select the middleware version to create a project for. The list of available versions must be updated, and if the setup for a middleware version has changed, template files must be updated.
 |-
 | Ontology Project Wizard || The dependency and approach is the same as for the Project and Item Wizard 
 |-
-| Model Transformation Tool || The ontology transformation supports different versions of the middleware, and lets the user select the transformation. If the API of the ontology representation changes in the middleware, this must be updated. Also the dialog box for the target middleware version must be updated. See also the description of the tool in section 5.13.2 of [http://www.universaal.org/images/stories/deliverables/D3.1-D.pdf universAAL D3.1] Part II.
+| Model Transformation Tool || The ontology transformation supports different versions of the middleware, and lets the user select the transformation. If the API of the ontology representation changes in the middleware, this must be updated. Also the dialog box for the target middleware version must be updated.
 |-
 | universAAL Runner || This tool allows the developer to select the middleware version as part of creating a launch configuration. The tool must be updated for new version numbers of the middleware.
 |}
