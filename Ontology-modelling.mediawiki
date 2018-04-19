@@ -1,17 +1,17 @@
 == Role and benefits of this tool ==
-This AAL Studio tool is intended to be used by developers of services and platform components that need to create or extend an own ontology. The goal of the tool is to simplify the development of ontologies, by generating most of the required Java code based on a more high-level description. Benefits of this approach is simpler and quicker development and maintenance of ontologies, avoiding manually introduced mistakes in the code, and more uniform implementation code. 
+This universAAL Studio tool is intended to be used by developers of services and platform components that need to create or extend an own ontology. The goal of the tool is to simplify the development of ontologies, by generating most of the required Java code based on a more high-level description. Benefits of this approach is simpler and quicker development and maintenance of ontologies, avoiding manually introduced mistakes in the code, and more uniform implementation code. 
 
 The Ontology Modelling Tool (OMT) provides a simple user interface that enables ontology developers to focus on the ontology concepts instead of the java representation of it.
 
 The use of this tool is not mandatory, but highly recommended. The alternative to using the tool (in combination with the [[Transformation-OWL-UML-Java|Model Transformation Tool]]) is to manually code the ontologies as Java code. The [https://github.com/universAAL/platform/wiki Reference Documentation] describes the approach for manual coding of ontologies. Compared to the manual coding, this tool provides the following benefits:
-*Simplify the process of creating ontologies for use on uaal mw
+*Simplify the process of creating ontologies for use on universAAL middleware
 *Lower learning threshold
 *Reduce effort required (time)
 *Limit error-prone activities 
 *Reuse in universAAL and for other platforms (representations)
 
 == Overview of functionality ==
-The AAL Studio support for ontology modelling enable you to create or extend ontologies by building a model of the ontology and then generating the Java code that represent the model. The tools are built around the open source Eclipse projects Papyrus (for modelling) and MOFScript (for code generation), with extensions that include UML profiles for ontology modelling and transformations that generate the Java code. Also, the tools include the [[Ontology Project Wizard]] which help you to quickly set up a new ontology project with a model you can start from.   
+The universAAL Studio support for ontology modelling enable you to create or extend ontologies by building a model of the ontology and then generating the Java code that represent the model. The tools are built around the open source Eclipse projects Papyrus (for modelling) and MOFScript (for code generation), with extensions that include UML profiles for ontology modelling and transformations that generate the Java code. Also, the tools include the [[Ontology Project Wizard]] which help you to quickly set up a new ontology project with a model you can start from.   
 
 The current version of this tool has been successfully tested with small example ontologies. More complex ontologies including multiple root packages and multiple levels of packages are supported in the current version, but it is recommended to keep the ontologies at a reasonable size as the tool has not yet been thoroughly tested with complex ontologies.
 
@@ -63,7 +63,7 @@ To create a new ontology, all the required effort can be done on the UML model. 
 This section describes the basic steps of creating or refining an ontology. Following these steps will allow you to create a model that can be used to automatically generate the corresponding ontology Java code following the conventions of the universAAL platform. 
 
 
-*Start AAL Studio and create a new Ontology modelling project 
+*Start universAAL Studio and create a new Ontology modelling project 
 [[Ontology_project_structure.png]]
 
 *Ensure that you're in the Papyrus perspective. Double-click the diagram/model and verify that the diagram is loaded properly. The wizard creates a template ontology with a set of classes that you can rename or replace. A simple ontology is shown below
@@ -72,7 +72,7 @@ This section describes the basic steps of creating or refining an ontology. Foll
 *To add more concepts and properties, chose elements from the palette.
 [[Palette.png]]
 
-*To create the java code for your ontology, select the UML file in the package explorer (you may have to switch to the Java perspective), right-click, select AAL Studio and "Transform UML Ontology to Java" This will create a set of java files in the src packages and update the project's POM file. Example of the java code for the example ontology is shown below.
+*To create the java code for your ontology, select the UML file in the package explorer (you may have to switch to the Java perspective), right-click, select universAAL Studio and "Transform UML Ontology to Java" This will create a set of java files in the src packages and update the project's POM file. Example of the java code for the example ontology is shown below.
 [[Flying_code.png]]
 
 === Importing and using elements from existing ontologies ===
@@ -107,19 +107,3 @@ The modelling process using the AAL Studio Ontology Modelling tool is shown in t
 == Known remaining limitations and problems ==
 * Only some of the upper ontologies are available for import - updates are planned
 * Popup error saying "An internal error..." sometimes appear due to bug in Papyrus,<br>but editor continues to work. Workaround: delete explanation notes from model.
-
-== Ontology Modelling video ==
-This AAL Studio tool is intended to be used by developers of services and platform components that need to create or extend an own ontology. The goal of the tool is to simplify the development of ontologies, by generating most of the required Java code based on a more high-level description. 
-
-The process of creating a new ontology for use in universAAL follows three basic steps:
-* Create an ontology project using a wizard (see | Ontology Wizard for details about the wizard)
-* Design a model of the ontology in UML
-* Generate the Java representation of the ontology and Maven POM files from the model
-
-The wizard will create a project with the necessary packages and files. The two main model files are:
-* <ontologyName>.uml: the model itself, stored as XMI
-* <ontologyName>.di: the diagram view of the .uml file
-
-The video-tutorial below will guide you through the process of using the tool.
-
-[http://forge.universaal.org/mediawiki/images/player.swf?file=ontology_modelling_v2.flv" Video]
