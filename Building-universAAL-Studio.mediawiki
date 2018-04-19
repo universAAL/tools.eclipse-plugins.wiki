@@ -10,7 +10,7 @@ The following table describes the content of the trunk folder of the Subversion 
 |-
 !Folder !! universAAL Studio !! Contained tool(s) name (as listed in this document) or description of content
 |-
-| aalstudio || X || universAAL Studio Core (defines universAAL Studio menu sections, etc)
+| studio || X || universAAL Studio Core (defines universAAL Studio menu sections, etc)
 |-
 | ConfigurationExtractor || X || Configuration Editor
 |-
