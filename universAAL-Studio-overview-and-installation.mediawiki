@@ -36,7 +36,7 @@ Note: The Pax Runner for Eclipse plugin has been reintroduced in the universAAL 
 
 === Tool installation procedure ===
 
-The Eclipse Update Site for universAAL packages the universAAL Studio tools for easy downloading and installation from Eclipse. The update site can be accessed from the built-in functionality of Eclipse. The update site is available at:
+The Eclipse Update Site for universAAL packages the universAAL Studio tools for easy downloading and installation from Eclipse. The update site can be accessed from the built-in functionality of Eclipse. The update site is available at the appropriate subfolder of:
 [http://depot.universaal.org/eclipse-update/ http://depot.universaal.org/eclipse-update/]
 
 {|
