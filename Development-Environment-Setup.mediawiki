@@ -11,46 +11,46 @@ The following screenshot shows the main screen of this tool:
 
 The first option will adapt the maven settings file, that is usually located at C:\Users\myusername\.m2, to include the four universAAL repositories. If the settings.xml file exists, a backup is created (further backups will overwrite the old backup). If the file does not exist, a new one will be created. Most notably, the following content will be checked and added, if not existent:
 
-<pre>
-	<profiles>
-		<profile>
-			<activation>
-				<activeByDefault>true</activeByDefault>
-			</activation>
-			<repositories>
-				<repository>
-					<id>uaal</id>
-					<name>universAAL Repositories</name>
-					<url>http://depot.universaal.org/maven-repo/releases/</url>
-					<snapshots>
-						<enabled>false</enabled>
-					</snapshots>
-				</repository>
-				<repository>
-					<id>uaal-snapshots</id>
-					<name>universAAL Snapshot Repositories</name>
-					<url>http://depot.universaal.org/maven-repo/snapshots/</url>
-					<releases>
-						<enabled>false</enabled>
-					</releases>
-				</repository>
-				<repository>
-					<id>uaal-thirdparty</id>
-					<name>universAAL ThirdParty Repositories</name>
-					<url>http://depot.universaal.org/maven-repo/thirdparty/</url>
-				</repository>
-				<repository>
-					<id>uaal-thirdparty-snapshots</id>
-					<name>universAAL ThirdParty Repositories</name>
-					<url>http://depot.universaal.org/maven-repo/thirdparty-snapshots/</url>
-					<releases>
-						<enabled>false</enabled>
-					</releases>
-				</repository>
-			</repositories>
-		</profile>
-	</profiles>
-</pre>
+```xml
+<profiles>
+   <profile>
+      <activation>
+         <activeByDefault>true</activeByDefault>
+      </activation>
+      <repositories>
+         <repository>
+            <id>uaal</id>
+            <name>universAAL Repositories</name>
+            <url>http://depot.universaal.org/maven-repo/releases/</url>
+            <snapshots>
+               <enabled>false</enabled>
+            </snapshots>
+         </repository>
+         <repository>
+            <id>uaal-snapshots</id>
+            <name>universAAL Snapshot Repositories</name>
+            <url>http://depot.universaal.org/maven-repo/snapshots/</url>
+            <releases>
+               <enabled>false</enabled>
+            </releases>
+         </repository>
+         <repository>
+            <id>uaal-thirdparty</id>
+            <name>universAAL ThirdParty Repositories</name>
+            <url>http://depot.universaal.org/maven-repo/thirdparty/</url>
+         </repository>
+         <repository>
+            <id>uaal-thirdparty-snapshots</id>
+            <name>universAAL ThirdParty Repositories</name>
+            <url>http://depot.universaal.org/maven-repo/thirdparty-snapshots/</url>
+            <releases>
+               <enabled>false</enabled>
+            </releases>
+         </repository>
+      </repositories>
+   </profile>
+</profiles>
+```
 
 If you want to do this step manually, you can find an example file to see how to do it (or copy it directly) in [https://github.com/universAAL/maven/tree/master/maven-repo-settings/settings.xml].
 
